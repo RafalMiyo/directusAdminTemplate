@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1419faec-e263-431c-bd5f-a57f394c39f6",
+    "form": null,
+    "headline": "Get all the goodness, right in your inbox",
+    "tagline": "Newsletter",
+    "date_created": "2025-05-07T01:22:45.902Z",
+    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
+    "date_updated": "2026-05-28T21:44:32.352Z",
+    "user_updated": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2"
+  },
+  {
+    "id": "185eca12-4af1-4a1c-bfd7-4bc2fab52097",
+    "form": "36493b64-2bad-4c58-9d70-785ccb12ee26",
+    "headline": "Let's talk about your project",
+    "tagline": "Contact",
+    "date_created": "2025-05-07T01:22:45.902Z",
+    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
+    "date_updated": "2026-05-28T21:44:32.358Z",
+    "user_updated": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2"
+  },
+  {
+    "id": "388fb972-bb44-4eac-a2d6-89c99927a4cb",
+    "form": null,
+    "headline": "Get all the goodness, right in your inbox",
+    "tagline": "Newsletter",
+    "date_created": "2025-05-07T01:22:45.902Z",
+    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
+    "date_updated": "2026-05-28T21:44:32.362Z",
+    "user_updated": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2"
+  },
+  {
+    "id": "3e262b2d-48fc-4816-b5e8-c991817d56fc",
+    "form": null,
+    "headline": "Subscribe to get updates",
+    "tagline": "Newsletter",
+    "date_created": "2025-05-07T01:22:45.902Z",
+    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
+    "date_updated": "2026-05-28T21:44:32.368Z",
+    "user_updated": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "060b632d-d70d-4db1-8b95-4fbab7a52ae8",
+    "headline": "All rabbits, all the time",
+    "collection": "posts",
+    "limit": 6,
+    "date_created": "2025-05-07T01:22:46.276Z",
+    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
+    "date_updated": "2026-05-28T21:44:32.751Z",
+    "user_updated": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2"
+  }
+]

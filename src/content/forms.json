@@ -1,0 +1,25 @@
+[
+  {
+    "id": "36493b64-2bad-4c58-9d70-785ccb12ee26",
+    "on_success": "message",
+    "sort": null,
+    "submit_label": "Get Started",
+    "success_message": null,
+    "title": "Kontakt",
+    "success_redirect_url": null,
+    "is_active": true,
+    "emails": null,
+    "date_created": "2025-05-07T01:00:24.531Z",
+    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
+    "date_updated": "2026-05-29T18:47:27.342Z",
+    "user_updated": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
+    "fields": [
+      "eef0eb77-ecab-4fba-9903-c46d6ad6d85b",
+      "bbc7b1c6-304e-4ee1-9afa-c5cffda6af27",
+      "a3d87bc0-f143-44ca-bea0-9eaf56b67783",
+      "a5222af8-f9a2-4d1a-9713-7ce0e2d5edc5",
+      "56c64efd-520f-4578-acca-e0565e247681"
+    ],
+    "submissions": []
+  }
+]

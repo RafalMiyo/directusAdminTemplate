@@ -1,0 +1,996 @@
+[
+  {
+    "collection": "ai_prompts",
+    "meta": {
+      "collection": "ai_prompts",
+      "icon": "magic_button",
+      "note": "Store and manage all your prompts for LLMs",
+      "display_template": "{{name}}",
+      "hidden": true,
+      "singleton": false,
+      "translations": null,
+      "archive_field": null,
+      "archive_app_filter": true,
+      "archive_value": "archived",
+      "unarchive_value": "draft",
+      "sort_field": "sort",
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": null,
+      "sort": 12,
+      "group": null,
+      "collapse": "open",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": {
+      "schema": "public",
+      "name": "ai_prompts",
+      "comment": null
+    }
+  },
+  {
+    "collection": "block_button",
+    "meta": {
+      "collection": "block_button",
+      "icon": "smart_button",
+      "note": null,
+      "display_template": "{{label}} - {{type}}",
+      "hidden": true,
+      "singleton": false,
+      "translations": [
+        {
+          "language": "en-US",
+          "translation": "Button",
+          "singular": "Button",
+          "plural": "Buttons"
+        },
+        {
+          "language": "pl-PL",
+          "translation": "Button",
+          "singular": "Button",
+          "plural": "Buttony"
+        }
+      ],
+      "archive_field": null,
+      "archive_app_filter": true,
+      "archive_value": "archived",
+      "unarchive_value": "draft",
+      "sort_field": "sort",
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": [
+        "sort",
+        "type",
+        "page",
+        "post",
+        "url",
+        "label",
+        "variant"
+      ],
+      "sort": 1,
+      "group": "block_button_group",
+      "collapse": "open",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": {
+      "schema": "public",
+      "name": "block_button",
+      "comment": null
+    }
+  },
+  {
+    "collection": "block_button_group",
+    "meta": {
+      "collection": "block_button_group",
+      "icon": "smart_button",
+      "note": null,
+      "display_template": "{{buttons.label}}",
+      "hidden": true,
+      "singleton": false,
+      "translations": [
+        {
+          "language": "en-US",
+          "translation": "Button Group",
+          "singular": "Button Group",
+          "plural": "Button Groups"
+        },
+        {
+          "language": "pl-PL",
+          "translation": "Button Grupa",
+          "singular": "Button Grupa",
+          "plural": "Button Grupy"
+        }
+      ],
+      "archive_field": null,
+      "archive_app_filter": true,
+      "archive_value": "archived",
+      "unarchive_value": "draft",
+      "sort_field": null,
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": [
+        "sort",
+        "buttons.sort",
+        "buttons.type",
+        "buttons.page",
+        "buttons.post",
+        "buttons.url",
+        "buttons.label",
+        "buttons.variant"
+      ],
+      "sort": 8,
+      "group": "blocks",
+      "collapse": "open",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": {
+      "schema": "public",
+      "name": "block_button_group",
+      "comment": null
+    }
+  },
+  {
+    "collection": "block_form",
+    "meta": {
+      "collection": "block_form",
+      "icon": "format_shapes",
+      "note": null,
+      "display_template": "{{form.title}}",
+      "hidden": true,
+      "singleton": false,
+      "translations": [
+        {
+          "language": "en-US",
+          "translation": "Form"
+        },
+        {
+          "language": "pl-PL",
+          "translation": "Formularz",
+          "singular": "Formularz",
+          "plural": "Formularz"
+        }
+      ],
+      "archive_field": null,
+      "archive_app_filter": true,
+      "archive_value": null,
+      "unarchive_value": null,
+      "sort_field": null,
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": [
+        "tagline",
+        "headline",
+        "form"
+      ],
+      "sort": 3,
+      "group": "blocks",
+      "collapse": "open",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": {
+      "schema": "public",
+      "name": "block_form",
+      "comment": null
+    }
+  },
+  {
+    "collection": "block_gallery",
+    "meta": {
+      "collection": "block_gallery",
+      "icon": "grid_view",
+      "note": null,
+      "display_template": "{{headline}}",
+      "hidden": true,
+      "singleton": false,
+      "translations": [
+        {
+          "language": "en-US",
+          "translation": "Gallery",
+          "singular": "Gallery",
+          "plural": "Gallery"
+        },
+        {
+          "language": "pl-PL",
+          "translation": "Galeria",
+          "singular": "Galeria",
+          "plural": "Galeria"
+        }
+      ],
+      "archive_field": null,
+      "archive_app_filter": true,
+      "archive_value": null,
+      "unarchive_value": null,
+      "sort_field": null,
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": [
+        "headline",
+        "items.block_gallery",
+        "items.directus_file",
+        "items.sort"
+      ],
+      "sort": 5,
+      "group": "blocks",
+      "collapse": "open",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": {
+      "schema": "public",
+      "name": "block_gallery",
+      "comment": null
+    }
+  },
+  {
+    "collection": "block_gallery_items",
+    "meta": {
+      "collection": "block_gallery_items",
+      "icon": "gallery_thumbnail",
+      "note": null,
+      "display_template": null,
+      "hidden": true,
+      "singleton": false,
+      "translations": [
+        {
+          "language": "en-US",
+          "translation": "Gallery Items"
+        }
+      ],
+      "archive_field": null,
+      "archive_app_filter": true,
+      "archive_value": null,
+      "unarchive_value": null,
+      "sort_field": null,
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": null,
+      "sort": 1,
+      "group": "block_gallery",
+      "collapse": "open",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": {
+      "schema": "public",
+      "name": "block_gallery_items",
+      "comment": null
+    }
+  },
+  {
+    "collection": "block_hero",
+    "meta": {
+      "collection": "block_hero",
+      "icon": "aspect_ratio",
+      "note": null,
+      "display_template": "{{headline}}",
+      "hidden": true,
+      "singleton": false,
+      "translations": [
+        {
+          "language": "en-US",
+          "translation": "Hero",
+          "singular": "Hero",
+          "plural": "Hero"
+        },
+        {
+          "language": "pl-PL",
+          "translation": "Hero",
+          "singular": "Hero",
+          "plural": "Hero"
+        }
+      ],
+      "archive_field": null,
+      "archive_app_filter": true,
+      "archive_value": null,
+      "unarchive_value": null,
+      "sort_field": null,
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": [
+        "tagline",
+        "description",
+        "headline",
+        "image",
+        "layout",
+        "button_group.sort",
+        "button_group.buttons.sort",
+        "button_group.buttons.type",
+        "button_group.buttons.page",
+        "button_group.buttons.post",
+        "button_group.buttons.url",
+        "button_group.buttons.label",
+        "button_group.buttons.variant"
+      ],
+      "sort": 1,
+      "group": "blocks",
+      "collapse": "open",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": {
+      "schema": "public",
+      "name": "block_hero",
+      "comment": null
+    }
+  },
+  {
+    "collection": "block_posts",
+    "meta": {
+      "collection": "block_posts",
+      "icon": "cards",
+      "note": null,
+      "display_template": "{{headline}}",
+      "hidden": true,
+      "singleton": false,
+      "translations": [
+        {
+          "language": "en-US",
+          "translation": "Posts"
+        },
+        {
+          "language": "pl-PL",
+          "translation": "Karty kolekcji",
+          "singular": "Karta kolekcji",
+          "plural": "Karty kolekcji"
+        }
+      ],
+      "archive_field": null,
+      "archive_app_filter": true,
+      "archive_value": null,
+      "unarchive_value": null,
+      "sort_field": null,
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": [
+        "headline",
+        "collection",
+        "limit"
+      ],
+      "sort": 4,
+      "group": "blocks",
+      "collapse": "open",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": {
+      "schema": "public",
+      "name": "block_posts",
+      "comment": null
+    }
+  },
+  {
+    "collection": "block_pricing_cards",
+    "meta": {
+      "collection": "block_pricing_cards",
+      "icon": "price_change",
+      "note": null,
+      "display_template": null,
+      "hidden": true,
+      "singleton": false,
+      "translations": [
+        {
+          "language": "en-US",
+          "translation": "Pricing Cards"
+        }
+      ],
+      "archive_field": null,
+      "archive_app_filter": true,
+      "archive_value": null,
+      "unarchive_value": null,
+      "sort_field": null,
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": null,
+      "sort": 1,
+      "group": null,
+      "collapse": "open",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": {
+      "schema": "public",
+      "name": "block_pricing_cards",
+      "comment": null
+    }
+  },
+  {
+    "collection": "block_richtext",
+    "meta": {
+      "collection": "block_richtext",
+      "icon": "format_color_text",
+      "note": null,
+      "display_template": "{{headline}}",
+      "hidden": true,
+      "singleton": false,
+      "translations": [
+        {
+          "language": "en-US",
+          "translation": "Rich Text",
+          "singular": "Rich Text",
+          "plural": "Rich Text"
+        },
+        {
+          "language": "pl-PL",
+          "translation": "Treść",
+          "singular": "Treść",
+          "plural": "Treść"
+        }
+      ],
+      "archive_field": null,
+      "archive_app_filter": true,
+      "archive_value": null,
+      "unarchive_value": null,
+      "sort_field": null,
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": [
+        "tagline",
+        "headline"
+      ],
+      "sort": 2,
+      "group": "blocks",
+      "collapse": "open",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": {
+      "schema": "public",
+      "name": "block_richtext",
+      "comment": null
+    }
+  },
+  {
+    "collection": "blocks",
+    "meta": {
+      "collection": "blocks",
+      "icon": "content_copy",
+      "note": null,
+      "display_template": null,
+      "hidden": true,
+      "singleton": false,
+      "translations": null,
+      "archive_field": null,
+      "archive_app_filter": true,
+      "archive_value": null,
+      "unarchive_value": null,
+      "sort_field": null,
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": null,
+      "sort": 3,
+      "group": null,
+      "collapse": "closed",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": null
+  },
+  {
+    "collection": "form_fields",
+    "meta": {
+      "collection": "form_fields",
+      "icon": "input",
+      "note": "Individual fields for each form",
+      "display_template": "{{name}} • {{type}}",
+      "hidden": true,
+      "singleton": false,
+      "translations": null,
+      "archive_field": null,
+      "archive_app_filter": true,
+      "archive_value": null,
+      "unarchive_value": null,
+      "sort_field": null,
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": null,
+      "sort": 1,
+      "group": "forms",
+      "collapse": "open",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": {
+      "schema": "public",
+      "name": "form_fields",
+      "comment": null
+    }
+  },
+  {
+    "collection": "forms",
+    "meta": {
+      "collection": "forms",
+      "icon": "text_format",
+      "note": "Tworzenie formularzy",
+      "display_template": "{{title}}",
+      "hidden": false,
+      "singleton": false,
+      "translations": [
+        {
+          "language": "pl-PL",
+          "translation": "Formularze kontaktowe",
+          "singular": "Formularze kontaktowe",
+          "plural": "Formularze kontaktowe"
+        }
+      ],
+      "archive_field": "is_active",
+      "archive_app_filter": true,
+      "archive_value": "false",
+      "unarchive_value": "true",
+      "sort_field": "sort",
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": [
+        "title",
+        "submit_label",
+        "on_success",
+        "success_message",
+        "success_redirect_url",
+        "status",
+        "fields",
+        "emails"
+      ],
+      "sort": 5,
+      "group": null,
+      "collapse": "open",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": {
+      "schema": "public",
+      "name": "forms",
+      "comment": null
+    }
+  },
+  {
+    "collection": "form_submissions",
+    "meta": {
+      "collection": "form_submissions",
+      "icon": "inbox",
+      "note": "Data for all form responses",
+      "display_template": "{{timestamp}} • {{form}}",
+      "hidden": false,
+      "singleton": false,
+      "translations": [
+        {
+          "language": "pl-PL",
+          "translation": "Zgłoszenia kontaktowe",
+          "singular": "Zgłoszenia kontaktowe",
+          "plural": "Zgłoszenia kontaktowe"
+        }
+      ],
+      "archive_field": null,
+      "archive_app_filter": true,
+      "archive_value": null,
+      "unarchive_value": null,
+      "sort_field": null,
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": null,
+      "sort": 7,
+      "group": null,
+      "collapse": "open",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": {
+      "schema": "public",
+      "name": "form_submissions",
+      "comment": null
+    }
+  },
+  {
+    "collection": "form_submission_values",
+    "meta": {
+      "collection": "form_submission_values",
+      "icon": "list",
+      "note": "Individual responses to each form field within a form submission",
+      "display_template": null,
+      "hidden": true,
+      "singleton": false,
+      "translations": [
+        {
+          "language": "en-US",
+          "translation": "Submission Values"
+        },
+        {
+          "language": "pl-PL",
+          "translation": "Zgłoszenia kontaktowe",
+          "singular": "Zgłoszenia kontaktowe",
+          "plural": "Zgłoszenia kontaktowe"
+        }
+      ],
+      "archive_field": null,
+      "archive_app_filter": true,
+      "archive_value": null,
+      "unarchive_value": null,
+      "sort_field": null,
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": null,
+      "sort": 1,
+      "group": "form_submissions",
+      "collapse": "open",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": {
+      "schema": "public",
+      "name": "form_submission_values",
+      "comment": null
+    }
+  },
+  {
+    "collection": "globals",
+    "meta": {
+      "collection": "globals",
+      "icon": "settings_night_sight",
+      "note": "Site-wide settings",
+      "display_template": null,
+      "hidden": false,
+      "singleton": true,
+      "translations": [
+        {
+          "language": "pl-PL",
+          "translation": "Ustawienia",
+          "singular": "Ustawienia",
+          "plural": "Ustawienia"
+        }
+      ],
+      "archive_field": null,
+      "archive_app_filter": true,
+      "archive_value": null,
+      "unarchive_value": null,
+      "sort_field": null,
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": null,
+      "sort": 10,
+      "group": null,
+      "collapse": "open",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": {
+      "schema": "public",
+      "name": "globals",
+      "comment": null
+    }
+  },
+  {
+    "collection": "navigation",
+    "meta": {
+      "collection": "navigation",
+      "icon": "menu_open",
+      "note": "Dynamic menus for your site",
+      "display_template": null,
+      "hidden": false,
+      "singleton": false,
+      "translations": [
+        {
+          "language": "pl-PL",
+          "translation": "Nawigacja",
+          "singular": "Nawigacja",
+          "plural": "Nawigacje"
+        }
+      ],
+      "archive_field": "is_active",
+      "archive_app_filter": true,
+      "archive_value": "false",
+      "unarchive_value": "true",
+      "sort_field": null,
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": [
+        "title",
+        "status",
+        "items.title",
+        "items.type",
+        "items.url",
+        "items.children",
+        "items.parent",
+        "items.page",
+        "items.post"
+      ],
+      "sort": 9,
+      "group": null,
+      "collapse": "open",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": {
+      "schema": "public",
+      "name": "navigation",
+      "comment": null
+    }
+  },
+  {
+    "collection": "navigation_items",
+    "meta": {
+      "collection": "navigation_items",
+      "icon": "navigate_next",
+      "note": "Individual menu items",
+      "display_template": "{{title}}",
+      "hidden": true,
+      "singleton": false,
+      "translations": null,
+      "archive_field": null,
+      "archive_app_filter": true,
+      "archive_value": null,
+      "unarchive_value": null,
+      "sort_field": null,
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": [
+        "children",
+        "has_children",
+        "image",
+        "label",
+        "navigation",
+        "open_in_new_tab",
+        "title",
+        "type",
+        "url",
+        "post",
+        "page",
+        "sort"
+      ],
+      "sort": 1,
+      "group": "navigation",
+      "collapse": "open",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": {
+      "schema": "public",
+      "name": "navigation_items",
+      "comment": null
+    }
+  },
+  {
+    "collection": "page_blocks",
+    "meta": {
+      "collection": "page_blocks",
+      "icon": "code_blocks",
+      "note": null,
+      "display_template": null,
+      "hidden": true,
+      "singleton": false,
+      "translations": null,
+      "archive_field": null,
+      "archive_app_filter": false,
+      "archive_value": null,
+      "unarchive_value": null,
+      "sort_field": "sort",
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": [
+        "page",
+        "sort",
+        "item:block_hero.tagline",
+        "item:block_hero.headline",
+        "item:block_hero.description",
+        "item:block_hero.button_group.sort",
+        "item:block_hero.button_group.buttons.sort",
+        "item:block_hero.button_group.buttons.type",
+        "item:block_hero.button_group.buttons.page",
+        "item:block_hero.button_group.buttons.post",
+        "item:block_hero.button_group.buttons.url",
+        "item:block_hero.button_group.buttons.label",
+        "item:block_hero.button_group.buttons.variant",
+        "item:block_hero.image",
+        "item:block_richtext.tagline",
+        "item:block_richtext.headline",
+        "item:block_form.tagline",
+        "item:block_form.headline",
+        "item:block_form.form",
+        "item:block_posts.headline",
+        "item:block_posts.collection",
+        "item:block_gallery.headline",
+        "item:block_gallery.items",
+        "item:block_pricing.headline",
+        "collection",
+        "hide_block",
+        "background"
+      ],
+      "sort": 3,
+      "group": "pages",
+      "collapse": "open",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": {
+      "schema": "public",
+      "name": "page_blocks",
+      "comment": null
+    }
+  },
+  {
+    "collection": "pages",
+    "meta": {
+      "collection": "pages",
+      "icon": "web_asset",
+      "note": "Budowanie podstron",
+      "display_template": "{{title}}",
+      "hidden": false,
+      "singleton": false,
+      "translations": [
+        {
+          "language": "pl-PL",
+          "translation": "Strony",
+          "singular": "Strona",
+          "plural": "Strony"
+        }
+      ],
+      "archive_field": "status",
+      "archive_app_filter": true,
+      "archive_value": "archived",
+      "unarchive_value": "draft",
+      "sort_field": "sort",
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": [
+        "sort",
+        "title",
+        "status",
+        "seo",
+        "blocks.sort",
+        "blocks.page",
+        "blocks.item:block_hero.tagline",
+        "blocks.item:block_hero.headline",
+        "blocks.item:block_hero.description",
+        "blocks.item:block_hero.button_group.sort",
+        "blocks.item:block_hero.button_group.buttons.sort",
+        "blocks.item:block_hero.button_group.buttons.type",
+        "blocks.item:block_hero.button_group.buttons.page",
+        "blocks.item:block_hero.button_group.buttons.post",
+        "blocks.item:block_hero.button_group.buttons.url",
+        "blocks.item:block_hero.button_group.buttons.label",
+        "blocks.item:block_hero.button_group.buttons.variant",
+        "blocks.item:block_hero.image",
+        "blocks.item:block_hero.layout",
+        "blocks.item:block_richtext.tagline",
+        "blocks.item:block_richtext.headline",
+        "blocks.item:block_form.tagline",
+        "blocks.item:block_form.headline",
+        "blocks.item:block_form.form",
+        "blocks.item:block_posts.headline",
+        "blocks.item:block_posts.collection",
+        "blocks.item:block_posts.limit",
+        "blocks.item:block_gallery.headline",
+        "blocks.item:block_gallery.items.block_gallery",
+        "blocks.item:block_gallery.items.directus_file",
+        "blocks.item:block_gallery.items.sort",
+        "blocks.item:block_pricing.headline",
+        "blocks.collection",
+        "blocks.hide_block",
+        "blocks.background"
+      ],
+      "sort": 2,
+      "group": null,
+      "collapse": "open",
+      "preview_url": "http://localhost:3000{{permalink}}?preview=true&version={{$version}}",
+      "versioning": true
+    },
+    "schema": {
+      "schema": "public",
+      "name": "pages",
+      "comment": null
+    }
+  },
+  {
+    "collection": "posts",
+    "meta": {
+      "collection": "posts",
+      "icon": "article",
+      "note": "Wpisy blogowe",
+      "display_template": "{{title}}",
+      "hidden": false,
+      "singleton": false,
+      "translations": [
+        {
+          "language": "pl-PL",
+          "translation": "Posty",
+          "singular": "Post",
+          "plural": "Posty"
+        }
+      ],
+      "archive_field": "status",
+      "archive_app_filter": true,
+      "archive_value": "archived",
+      "unarchive_value": "draft",
+      "sort_field": "sort",
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": [
+        "title",
+        "slug",
+        "author",
+        "status",
+        "image",
+        "description",
+        "seo"
+      ],
+      "sort": 1,
+      "group": null,
+      "collapse": "open",
+      "preview_url": "http://localhost:3000/blog/{{slug}}?preview=true&version={{$version}}",
+      "versioning": true
+    },
+    "schema": {
+      "schema": "public",
+      "name": "posts",
+      "comment": null
+    }
+  },
+  {
+    "collection": "posty_directus_files",
+    "meta": {
+      "collection": "posty_directus_files",
+      "icon": "import_export",
+      "note": null,
+      "display_template": null,
+      "hidden": true,
+      "singleton": false,
+      "translations": null,
+      "archive_field": null,
+      "archive_app_filter": true,
+      "archive_value": null,
+      "unarchive_value": null,
+      "sort_field": null,
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": null,
+      "sort": 6,
+      "group": null,
+      "collapse": "open",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": {
+      "schema": "public",
+      "name": "posty_directus_files",
+      "comment": null
+    }
+  },
+  {
+    "collection": "redirects",
+    "meta": {
+      "collection": "redirects",
+      "icon": "turn_sharp_right",
+      "note": "Manage URL redirects for your website",
+      "display_template": "{{url_from}} • {{response_code}}",
+      "hidden": false,
+      "singleton": false,
+      "translations": [
+        {
+          "language": "pl-PL",
+          "translation": "Przekierowania",
+          "singular": "Przekierowania",
+          "plural": "Przekierowania"
+        }
+      ],
+      "archive_field": null,
+      "archive_app_filter": true,
+      "archive_value": null,
+      "unarchive_value": null,
+      "sort_field": null,
+      "accountability": "all",
+      "color": null,
+      "item_duplication_fields": null,
+      "sort": 11,
+      "group": null,
+      "collapse": "open",
+      "preview_url": null,
+      "versioning": false
+    },
+    "schema": {
+      "schema": "public",
+      "name": "redirects",
+      "comment": null
+    }
+  }
+]

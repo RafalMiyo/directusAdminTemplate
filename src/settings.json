@@ -1,0 +1,181 @@
+{
+  "id": 1,
+  "project_name": "Directus",
+  "project_url": "https://directus.io/",
+  "project_color": "#6644FF",
+  "project_logo": null,
+  "public_foreground": null,
+  "public_background": null,
+  "public_note": null,
+  "auth_login_attempts": 10,
+  "auth_password_policy": "/^.{8,}$/",
+  "storage_asset_transform": "all",
+  "storage_asset_presets": [
+    {
+      "key": "800w",
+      "fit": "inside",
+      "width": 800,
+      "quality": 90,
+      "withoutEnlargement": true,
+      "format": "webp",
+      "transforms": [],
+      "height": null
+    },
+    {
+      "key": "1200w",
+      "fit": "inside",
+      "width": 1200,
+      "quality": 90,
+      "withoutEnlargement": true,
+      "format": "webp",
+      "transforms": []
+    }
+  ],
+  "storage_default_folder": "ece7bab9-5433-4a63-b9f7-bde8b517d6d9",
+  "basemaps": null,
+  "mapbox_key": null,
+  "module_bar": [
+    {
+      "type": "module",
+      "id": "content",
+      "enabled": true
+    },
+    {
+      "type": "module",
+      "id": "visual",
+      "enabled": true
+    },
+    {
+      "type": "module",
+      "id": "users",
+      "enabled": true
+    },
+    {
+      "type": "module",
+      "id": "files",
+      "enabled": true
+    },
+    {
+      "type": "module",
+      "id": "insights",
+      "enabled": true
+    },
+    {
+      "type": "module",
+      "id": "settings",
+      "enabled": true,
+      "locked": true
+    },
+    {
+      "type": "module",
+      "id": "global-search",
+      "enabled": false
+    },
+    {
+      "type": "module",
+      "id": "deployments",
+      "enabled": false
+    }
+  ],
+  "project_descriptor": null,
+  "default_language": "pl-PL",
+  "custom_aspect_ratios": null,
+  "public_favicon": null,
+  "default_appearance": "auto",
+  "default_theme_light": "Directus Default",
+  "default_theme_dark": "Directus Default",
+  "report_error_url": null,
+  "report_bug_url": null,
+  "report_feature_url": null,
+  "public_registration": false,
+  "public_registration_verify_email": true,
+  "public_registration_role": null,
+  "public_registration_email_filter": null,
+  "visual_editor_urls": [
+    {
+      "url": "http://localhost:3000?visual-editing=true"
+    },
+    {
+      "url": "http://localhost:3000/blog?visual-editing=true"
+    },
+    {
+      "url": "https://directus.io/{{$version}}"
+    }
+  ],
+  "project_id": "019e6ff9-c0db-74ee-a668-e251aebb1b46",
+  "mcp_enabled": false,
+  "mcp_allow_deletes": false,
+  "mcp_prompts_collection": null,
+  "mcp_system_prompt_enabled": true,
+  "mcp_system_prompt": null,
+  "project_owner": "postmaster@miyostudio.pl",
+  "project_usage": "commercial",
+  "org_name": "miyo",
+  "product_updates": false,
+  "project_status": null,
+  "ai_openai_api_key": null,
+  "ai_anthropic_api_key": null,
+  "ai_system_prompt": null,
+  "ai_google_api_key": null,
+  "ai_openai_compatible_api_key": null,
+  "ai_openai_compatible_base_url": null,
+  "ai_openai_compatible_name": null,
+  "ai_openai_compatible_models": null,
+  "ai_openai_compatible_headers": null,
+  "ai_openai_allowed_models": [
+    "gpt-5-nano",
+    "gpt-5-mini",
+    "gpt-5"
+  ],
+  "ai_anthropic_allowed_models": [
+    "claude-haiku-4-5",
+    "claude-sonnet-4-5"
+  ],
+  "ai_google_allowed_models": [
+    "gemini-3-pro-preview",
+    "gemini-3-flash-preview",
+    "gemini-2.5-pro",
+    "gemini-2.5-flash"
+  ],
+  "collaborative_editing_enabled": false,
+  "command_palette_settings": {
+    "searchMode": "as_you_type",
+    "collections": [
+      {
+        "collection": "pages",
+        "displayTemplate": "{{title}}",
+        "descriptionField": "permalink",
+        "fields": [
+          "title",
+          "permalink"
+        ],
+        "limit": 10,
+        "availableGlobally": false
+      },
+      {
+        "collection": "posts",
+        "displayTemplate": "{{title}}",
+        "descriptionField": "description",
+        "fields": [
+          "title",
+          "description"
+        ],
+        "limit": 10,
+        "availableGlobally": true
+      },
+      {
+        "collection": "forms",
+        "displayTemplate": "{{title}}",
+        "descriptionField": null,
+        "fields": [
+          "values.field_name",
+          "title"
+        ],
+        "limit": 10,
+        "availableGlobally": false
+      }
+    ],
+    "triggerRate": 250,
+    "commandPaletteEnabled": true
+  }
+}

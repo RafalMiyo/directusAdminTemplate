@@ -1,0 +1,32 @@
+[
+  {
+    "id": "9f5eacab-a8ca-43f4-9830-22009d68cbe5",
+    "sort": 1,
+    "type": "page",
+    "page": "9821199f-4b05-49fb-8407-fbfe9b866ef0",
+    "post": null,
+    "label": "Skontaktuj się",
+    "variant": "default",
+    "button_group": null,
+    "url": null,
+    "date_created": "2025-05-07T01:25:11.102Z",
+    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
+    "date_updated": "2026-05-29T18:16:24.883Z",
+    "user_updated": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2"
+  },
+  {
+    "id": "8259a95e-c996-4880-9d6b-9d0d66848c67",
+    "sort": 1,
+    "type": "page",
+    "page": "9821199f-4b05-49fb-8407-fbfe9b866ef0",
+    "post": null,
+    "label": "O nas",
+    "variant": "default",
+    "button_group": null,
+    "url": null,
+    "date_created": "2025-05-07T01:25:11.102Z",
+    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
+    "date_updated": "2026-05-29T18:16:47.694Z",
+    "user_updated": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2bf32d52-c3db-46a7-9069-0d3cc723c030",
+    "language": "pl-PL",
+    "key": "In Review",
+    "value": "Recenzowane"
+  },
+  {
+    "id": "609f103f-3f3d-43ab-afd0-f4ffb3db96d2",
+    "language": "pl-PL",
+    "key": "published_at",
+    "value": "Data publikacji"
+  },
+  {
+    "id": "78026579-dc9a-44d4-b3e9-446345958016",
+    "language": "pl-PL",
+    "key": "in_review",
+    "value": "Recenzowane"
+  },
+  {
+    "id": "84467f76-f39a-45bd-a63e-f3f450351ec8",
+    "language": "pl-PL",
+    "key": "Meta Description",
+    "value": "Meta opis"
+  },
+  {
+    "id": "8be74450-2f67-4c3c-a179-8b388222aa98",
+    "language": "en-US",
+    "key": "help",
+    "value": "Help"
+  }
+]
