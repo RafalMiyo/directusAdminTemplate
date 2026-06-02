@@ -36,8 +36,8 @@
       "dateField": "timestamp",
       "valueField": "id"
     },
-    "date_created": "2026-05-28T21:44:38.020Z",
-    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2"
+    "date_created": "2026-05-29T19:56:30.399Z",
+    "user_created": null
   },
   {
     "id": "19b3d901-aa7c-4a04-bc9a-800e43510e69",
@@ -59,8 +59,8 @@
       "linkToItem": true,
       "displayTemplate": "{{timestamp}} • {{values}} • {{form}}"
     },
-    "date_created": "2026-05-28T21:44:38.122Z",
-    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2"
+    "date_created": "2026-05-29T19:56:30.500Z",
+    "user_created": null
   },
   {
     "id": "3861ceb1-11ff-4e9d-a985-60d862d90aa3",
@@ -84,8 +84,8 @@
         "use24": false
       }
     },
-    "date_created": "2026-05-28T21:44:38.222Z",
-    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2"
+    "date_created": "2026-05-29T19:56:30.601Z",
+    "user_created": null
   },
   {
     "id": "53575d2f-e3a0-4532-a176-d047cbbc11a7",
@@ -116,8 +116,8 @@
         ]
       }
     },
-    "date_created": "2026-05-28T21:44:38.321Z",
-    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2"
+    "date_created": "2026-05-29T19:56:30.699Z",
+    "user_created": null
   },
   {
     "id": "8cb3b63c-d8e3-4078-9160-096e32b9fcb0",
@@ -138,8 +138,8 @@
       "function": "count",
       "sortField": null
     },
-    "date_created": "2026-05-28T21:44:38.417Z",
-    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2"
+    "date_created": "2026-05-29T19:56:30.800Z",
+    "user_created": null
   },
   {
     "id": "b770ea7e-1b49-441f-ba6f-2d4b90e08070",
@@ -157,8 +157,8 @@
     "options": {
       "text": "Dashboard"
     },
-    "date_created": "2026-05-28T21:44:38.521Z",
-    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2"
+    "date_created": "2026-05-29T19:56:30.903Z",
+    "user_created": null
   },
   {
     "id": "dc01026c-1728-4e71-ab45-7cea9fc4751c",
@@ -182,7 +182,7 @@
         "use24": false
       }
     },
-    "date_created": "2026-05-28T21:44:38.620Z",
-    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2"
+    "date_created": "2026-05-29T19:56:31.003Z",
+    "user_created": null
   }
 ]

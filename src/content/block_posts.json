@@ -5,8 +5,18 @@
     "collection": "posts",
     "limit": 6,
     "date_created": "2025-05-07T01:22:46.276Z",
+    "user_created": null,
+    "date_updated": "2026-05-29T19:56:18.384Z",
+    "user_updated": null
+  },
+  {
+    "id": "2369f5a6-1948-48a5-b836-8fbb5eb0c6f2",
+    "headline": "<p>Posty</p>",
+    "collection": "posts",
+    "limit": 6,
+    "date_created": "2026-06-01T17:57:42.573Z",
     "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
-    "date_updated": "2026-05-28T21:44:32.751Z",
-    "user_updated": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2"
+    "date_updated": null,
+    "user_updated": null
   }
 ]

@@ -130,6 +130,26 @@
     }
   },
   {
+    "id": "864f5b6d-a195-46e8-9233-53e0789df4d6",
+    "bundle": null,
+    "meta": {
+      "enabled": true,
+      "id": "864f5b6d-a195-46e8-9233-53e0789df4d6",
+      "folder": "c8c97d5d-9921-45e2-94be-bbda09572d8b",
+      "source": "registry",
+      "bundle": null
+    },
+    "schema": {
+      "path": "/directus/extensions/.registry/c8c97d5d-9921-45e2-94be-bbda09572d8b",
+      "name": "@phillipmalboeuf/directus-interface-family-tree",
+      "version": "1.1.4",
+      "type": "interface",
+      "entrypoint": "dist/index.js",
+      "host": "^10.10.0",
+      "local": true
+    }
+  },
+  {
     "id": "8a827d6a-f820-4814-8803-9bcf398282d4",
     "bundle": null,
     "meta": {
@@ -194,7 +214,7 @@
     "id": "a2587ead-a73a-4718-88e2-02de0c78d57a",
     "bundle": null,
     "meta": {
-      "enabled": false,
+      "enabled": true,
       "id": "a2587ead-a73a-4718-88e2-02de0c78d57a",
       "folder": "f313973c-0a76-4eec-9bdf-8a37713bd797",
       "source": "registry",
@@ -326,11 +346,11 @@
     }
   },
   {
-    "id": "2c71a099-ed73-4d1d-819f-8794ab2bf423",
+    "id": "55163654-2f88-4e57-bdfb-9b4ec218f1d7",
     "bundle": "af053cdb-242e-4142-a053-e3e23d7658e5",
     "meta": {
       "enabled": true,
-      "id": "2c71a099-ed73-4d1d-819f-8794ab2bf423",
+      "id": "55163654-2f88-4e57-bdfb-9b4ec218f1d7",
       "folder": "checkbox-cards-interface",
       "source": "registry",
       "bundle": "af053cdb-242e-4142-a053-e3e23d7658e5"
@@ -341,41 +361,11 @@
     }
   },
   {
-    "id": "74f9789f-b1d4-49f4-8182-8b27463a4734",
-    "bundle": "6d5e25af-4c3e-4c81-8a42-d7b6f66c9703",
-    "meta": {
-      "enabled": true,
-      "id": "74f9789f-b1d4-49f4-8182-8b27463a4734",
-      "folder": "seo-interface",
-      "source": "registry",
-      "bundle": "6d5e25af-4c3e-4c81-8a42-d7b6f66c9703"
-    },
-    "schema": {
-      "name": "seo-interface",
-      "type": "interface"
-    }
-  },
-  {
-    "id": "7b7d79ba-dabb-4342-9a9d-71b8ebb9aa89",
-    "bundle": "6d5e25af-4c3e-4c81-8a42-d7b6f66c9703",
-    "meta": {
-      "enabled": true,
-      "id": "7b7d79ba-dabb-4342-9a9d-71b8ebb9aa89",
-      "folder": "seo-display",
-      "source": "registry",
-      "bundle": "6d5e25af-4c3e-4c81-8a42-d7b6f66c9703"
-    },
-    "schema": {
-      "name": "seo-display",
-      "type": "display"
-    }
-  },
-  {
-    "id": "be585fec-285d-4f27-84d1-6836e47cd362",
+    "id": "592b89c9-484b-44b6-88c4-67eca07ff05f",
     "bundle": "af053cdb-242e-4142-a053-e3e23d7658e5",
     "meta": {
       "enabled": true,
-      "id": "be585fec-285d-4f27-84d1-6836e47cd362",
+      "id": "592b89c9-484b-44b6-88c4-67eca07ff05f",
       "folder": "radio-cards-interface",
       "source": "registry",
       "bundle": "af053cdb-242e-4142-a053-e3e23d7658e5"
@@ -386,11 +376,41 @@
     }
   },
   {
-    "id": "ce99fb6d-a18e-454b-9113-d884b2d8ab7c",
+    "id": "a569a603-94b0-4408-90f2-178e1581fab8",
+    "bundle": "6d5e25af-4c3e-4c81-8a42-d7b6f66c9703",
+    "meta": {
+      "enabled": true,
+      "id": "a569a603-94b0-4408-90f2-178e1581fab8",
+      "folder": "seo-interface",
+      "source": "registry",
+      "bundle": "6d5e25af-4c3e-4c81-8a42-d7b6f66c9703"
+    },
+    "schema": {
+      "name": "seo-interface",
+      "type": "interface"
+    }
+  },
+  {
+    "id": "d13f8835-f8c9-42dd-86cb-7b196c326b08",
+    "bundle": "6d5e25af-4c3e-4c81-8a42-d7b6f66c9703",
+    "meta": {
+      "enabled": true,
+      "id": "d13f8835-f8c9-42dd-86cb-7b196c326b08",
+      "folder": "seo-display",
+      "source": "registry",
+      "bundle": "6d5e25af-4c3e-4c81-8a42-d7b6f66c9703"
+    },
+    "schema": {
+      "name": "seo-display",
+      "type": "display"
+    }
+  },
+  {
+    "id": "eadf6371-eed5-4bfb-91de-754b1510677b",
     "bundle": "af053cdb-242e-4142-a053-e3e23d7658e5",
     "meta": {
       "enabled": true,
-      "id": "ce99fb6d-a18e-454b-9113-d884b2d8ab7c",
+      "id": "eadf6371-eed5-4bfb-91de-754b1510677b",
       "folder": "image-uuid-interface",
       "source": "registry",
       "bundle": "af053cdb-242e-4142-a053-e3e23d7658e5"

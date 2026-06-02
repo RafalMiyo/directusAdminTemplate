@@ -6,6 +6,6 @@
     "src"
   ],
   "name": "directus-template-miyo-cms",
-  "templateName": "MiyoCMS",
+  "templateName": "miyo_cms",
   "version": "1.0.0"
 }

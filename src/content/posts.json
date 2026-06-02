@@ -1,23 +1,40 @@
 [
   {
     "id": "c96b64b4-9567-46f6-8eb5-ac2f37c4918d",
-    "image": null,
+    "image": "fe18b2b2-f0ee-4adb-a7e0-a7f98997964b",
     "slug": "testowy-post",
     "sort": null,
     "status": "published",
-    "title": "Testowy post",
+    "title": "Testowy post ",
     "description": "Krótki opis",
     "author": null,
-    "published_at": null,
+    "published_at": "2026-05-30T10:00:00.000Z",
     "seo": {
       "title": "Testowy post",
       "meta_description": "Krótki opis"
     },
     "date_created": "2026-05-28T21:44:31.853Z",
-    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
-    "date_updated": "2026-05-29T09:54:03.564Z",
+    "user_created": null,
+    "date_updated": "2026-06-01T18:30:31.186Z",
     "user_updated": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
     "content_alt": null,
-    "content": null
+    "content": {
+      "time": 1780338630169,
+      "blocks": [
+        {
+          "id": "EJ_xs6XTKX",
+          "type": "paragraph",
+          "data": {
+            "text": "tresc"
+          },
+          "tunes": {
+            "alignment": {
+              "alignment": "left"
+            }
+          }
+        }
+      ],
+      "version": "2.31.2"
+    }
   }
 ]

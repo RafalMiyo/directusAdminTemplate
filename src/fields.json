@@ -7342,7 +7342,7 @@
       "display_options": null,
       "readonly": false,
       "hidden": false,
-      "sort": 16,
+      "sort": 10,
       "width": "full",
       "translations": [
         {
@@ -7576,7 +7576,7 @@
       "display_options": {},
       "readonly": false,
       "hidden": false,
-      "sort": 18,
+      "sort": 16,
       "width": "full",
       "translations": null,
       "note": "Social media profile URLs",
@@ -7672,7 +7672,7 @@
       "display": null,
       "display_options": null,
       "readonly": false,
-      "hidden": true,
+      "hidden": false,
       "sort": 9,
       "width": "half",
       "translations": null,
@@ -7724,7 +7724,7 @@
       "display_options": null,
       "readonly": false,
       "hidden": false,
-      "sort": 13,
+      "sort": 14,
       "width": "half",
       "translations": null,
       "note": null,
@@ -7775,7 +7775,7 @@
       "display_options": null,
       "readonly": false,
       "hidden": false,
-      "sort": 11,
+      "sort": 12,
       "width": "half",
       "translations": null,
       "note": null,
@@ -7924,7 +7924,7 @@
       "display_options": null,
       "readonly": false,
       "hidden": true,
-      "sort": 12,
+      "sort": 13,
       "width": "half",
       "translations": [
         {
@@ -10077,7 +10077,7 @@
       },
       "readonly": false,
       "hidden": false,
-      "sort": 4,
+      "sort": 3,
       "width": "half",
       "translations": null,
       "note": "Is this page published?",
@@ -10350,7 +10350,7 @@
       "name": "slug",
       "table": "pages",
       "data_type": "character varying",
-      "default_value": "/",
+      "default_value": null,
       "generation_expression": null,
       "max_length": 255,
       "numeric_precision": null,
@@ -10373,7 +10373,7 @@
       "interface": "extension-wpslug",
       "options": {
         "template": "{{title}}",
-        "prefix": "/"
+        "prefix": null
       },
       "display": null,
       "display_options": null,
@@ -10385,6 +10385,67 @@
       "note": null,
       "conditions": null,
       "required": true,
+      "group": "meta_settings",
+      "validation": null,
+      "validation_message": null,
+      "searchable": true
+    }
+  },
+  {
+    "collection": "pages",
+    "field": "published_at",
+    "type": "dateTime",
+    "schema": {
+      "name": "published_at",
+      "table": "pages",
+      "data_type": "timestamp without time zone",
+      "default_value": null,
+      "generation_expression": null,
+      "max_length": null,
+      "numeric_precision": null,
+      "numeric_scale": null,
+      "is_generated": false,
+      "is_nullable": true,
+      "is_unique": false,
+      "is_indexed": false,
+      "is_primary_key": false,
+      "has_auto_increment": false,
+      "foreign_key_schema": null,
+      "foreign_key_table": null,
+      "foreign_key_column": null,
+      "comment": null
+    },
+    "meta": {
+      "collection": "pages",
+      "field": "published_at",
+      "special": [
+        "date-created"
+      ],
+      "interface": "datetime",
+      "options": null,
+      "display": null,
+      "display_options": null,
+      "readonly": false,
+      "hidden": false,
+      "sort": 4,
+      "width": "half",
+      "translations": null,
+      "note": null,
+      "conditions": [
+        {
+          "name": "Show If Status = Published",
+          "rule": {
+            "_and": [
+              {
+                "status": {
+                  "_eq": "published"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "required": false,
       "group": "meta_settings",
       "validation": null,
       "validation_message": null,
@@ -10866,7 +10927,9 @@
     "meta": {
       "collection": "posts",
       "field": "published_at",
-      "special": null,
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": {
         "use24": false,
@@ -11972,48 +12035,25 @@
     }
   },
   {
-    "collection": "navigation",
+    "collection": "block_gallery",
     "field": "items",
     "type": "alias",
     "schema": null,
     "meta": {
-      "collection": "navigation",
+      "collection": "block_gallery",
       "field": "items",
       "special": [
-        "o2m"
+        "files"
       ],
-      "interface": "list-o2m",
+      "interface": "files",
       "options": {
-        "enableLink": true,
-        "filter": {
-          "_and": [
-            {
-              "_and": [
-                {
-                  "navigation": {
-                    "_null": true
-                  }
-                },
-                {
-                  "parent": {
-                    "navigation": {
-                      "_null": true
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        "template": "{{title}} • {{type}}"
+        "folder": "ece7bab9-5433-4a63-b9f7-bde8b517d6d9"
       },
-      "display": "related-values",
-      "display_options": {
-        "template": "{{title}} • {{type}}"
-      },
+      "display": null,
+      "display_options": null,
       "readonly": false,
       "hidden": false,
-      "sort": 10,
+      "sort": 9,
       "width": "full",
       "translations": [
         {
@@ -12021,7 +12061,7 @@
           "translation": "Elementy"
         }
       ],
-      "note": "Links within the menu.",
+      "note": null,
       "conditions": null,
       "required": false,
       "group": null,
@@ -12065,36 +12105,49 @@
     }
   },
   {
-    "collection": "block_gallery",
-    "field": "items",
+    "collection": "forms",
+    "field": "submissions",
     "type": "alias",
     "schema": null,
     "meta": {
-      "collection": "block_gallery",
-      "field": "items",
+      "collection": "forms",
+      "field": "submissions",
       "special": [
-        "files"
+        "o2m"
       ],
-      "interface": "files",
+      "interface": "list-o2m",
       "options": {
-        "folder": "ece7bab9-5433-4a63-b9f7-bde8b517d6d9"
+        "layout": "table",
+        "fields": [
+          "timestamp",
+          "values.value",
+          "values.field.name"
+        ],
+        "sort": "timestamp",
+        "enableCreate": false,
+        "enableSelect": false,
+        "limit": 25,
+        "enableSearchFilter": true,
+        "enableLink": true
       },
-      "display": null,
-      "display_options": null,
-      "readonly": false,
+      "display": "related-values",
+      "display_options": {
+        "template": "{{values.value}}"
+      },
+      "readonly": true,
       "hidden": false,
-      "sort": 9,
-      "width": "full",
+      "sort": 2,
+      "width": "fill",
       "translations": [
         {
           "language": "pl-PL",
-          "translation": "Elementy"
+          "translation": "Zgłoszenia"
         }
       ],
-      "note": null,
+      "note": "Received form responses.",
       "conditions": null,
       "required": false,
-      "group": null,
+      "group": "meta_submissions",
       "validation": null,
       "validation_message": null,
       "searchable": true
@@ -12138,38 +12191,6 @@
   },
   {
     "collection": "forms",
-    "field": "meta_notice_form_fields",
-    "type": "alias",
-    "schema": null,
-    "meta": {
-      "collection": "forms",
-      "field": "meta_notice_form_fields",
-      "special": [
-        "alias",
-        "no-data"
-      ],
-      "interface": "presentation-notice",
-      "options": {
-        "text": " Create custom forms by adding and configuring your desired input fields below. No coding required."
-      },
-      "display": null,
-      "display_options": null,
-      "readonly": false,
-      "hidden": false,
-      "sort": 1,
-      "width": "full",
-      "translations": null,
-      "note": null,
-      "conditions": null,
-      "required": false,
-      "group": "meta_fields",
-      "validation": null,
-      "validation_message": null,
-      "searchable": true
-    }
-  },
-  {
-    "collection": "forms",
     "field": "meta_header_forms",
     "type": "alias",
     "schema": null,
@@ -12203,38 +12224,32 @@
     }
   },
   {
-    "collection": "pages",
-    "field": "meta_tabs",
+    "collection": "forms",
+    "field": "meta_notice_form_fields",
     "type": "alias",
     "schema": null,
     "meta": {
-      "collection": "pages",
-      "field": "meta_tabs",
+      "collection": "forms",
+      "field": "meta_notice_form_fields",
       "special": [
         "alias",
-        "no-data",
-        "group"
+        "no-data"
       ],
-      "interface": "group-tabs",
+      "interface": "presentation-notice",
       "options": {
-        "fillWidth": true
+        "text": " Create custom forms by adding and configuring your desired input fields below. No coding required."
       },
       "display": null,
       "display_options": null,
       "readonly": false,
       "hidden": false,
-      "sort": 8,
+      "sort": 1,
       "width": "full",
-      "translations": [
-        {
-          "language": "en-US",
-          "translation": "Tabs"
-        }
-      ],
+      "translations": null,
       "note": null,
       "conditions": null,
       "required": false,
-      "group": null,
+      "group": "meta_fields",
       "validation": null,
       "validation_message": null,
       "searchable": true
@@ -12275,6 +12290,38 @@
       "conditions": null,
       "required": false,
       "group": "meta_fields",
+      "validation": null,
+      "validation_message": null,
+      "searchable": true
+    }
+  },
+  {
+    "collection": "forms",
+    "field": "meta_notice_form_emails",
+    "type": "alias",
+    "schema": null,
+    "meta": {
+      "collection": "forms",
+      "field": "meta_notice_form_emails",
+      "special": [
+        "alias",
+        "no-data"
+      ],
+      "interface": "presentation-notice",
+      "options": {
+        "text": "Ustaw powiadomienia po otrzymaniu zgłoszenia"
+      },
+      "display": null,
+      "display_options": null,
+      "readonly": false,
+      "hidden": false,
+      "sort": 1,
+      "width": "full",
+      "translations": null,
+      "note": null,
+      "conditions": null,
+      "required": false,
+      "group": "meta_emails",
       "validation": null,
       "validation_message": null,
       "searchable": true
@@ -12362,87 +12409,6 @@
   },
   {
     "collection": "forms",
-    "field": "submissions",
-    "type": "alias",
-    "schema": null,
-    "meta": {
-      "collection": "forms",
-      "field": "submissions",
-      "special": [
-        "o2m"
-      ],
-      "interface": "list-o2m",
-      "options": {
-        "layout": "table",
-        "fields": [
-          "timestamp",
-          "values.value",
-          "values.field.name"
-        ],
-        "sort": "timestamp",
-        "enableCreate": false,
-        "enableSelect": false,
-        "limit": 25,
-        "enableSearchFilter": true,
-        "enableLink": true
-      },
-      "display": "related-values",
-      "display_options": {
-        "template": "{{values.value}}"
-      },
-      "readonly": true,
-      "hidden": false,
-      "sort": 2,
-      "width": "fill",
-      "translations": [
-        {
-          "language": "pl-PL",
-          "translation": "Zgłoszenia"
-        }
-      ],
-      "note": "Received form responses.",
-      "conditions": null,
-      "required": false,
-      "group": "meta_submissions",
-      "validation": null,
-      "validation_message": null,
-      "searchable": true
-    }
-  },
-  {
-    "collection": "forms",
-    "field": "meta_notice_form_responses",
-    "type": "alias",
-    "schema": null,
-    "meta": {
-      "collection": "forms",
-      "field": "meta_notice_form_responses",
-      "special": [
-        "alias",
-        "no-data"
-      ],
-      "interface": "presentation-notice",
-      "options": {
-        "text": "Tabela przesłanych zgłoszeń"
-      },
-      "display": null,
-      "display_options": null,
-      "readonly": false,
-      "hidden": false,
-      "sort": 1,
-      "width": "full",
-      "translations": null,
-      "note": null,
-      "conditions": null,
-      "required": false,
-      "group": "meta_submissions",
-      "validation": null,
-      "validation_message": null,
-      "searchable": true
-    }
-  },
-  {
-    "collection": "forms",
     "field": "meta_emails",
     "type": "alias",
     "schema": null,
@@ -12483,19 +12449,19 @@
   },
   {
     "collection": "forms",
-    "field": "meta_notice_form_emails",
+    "field": "meta_notice_form_responses",
     "type": "alias",
     "schema": null,
     "meta": {
       "collection": "forms",
-      "field": "meta_notice_form_emails",
+      "field": "meta_notice_form_responses",
       "special": [
         "alias",
         "no-data"
       ],
       "interface": "presentation-notice",
       "options": {
-        "text": "Ustaw powiadomienia po otrzymaniu zgłoszenia"
+        "text": "Tabela przesłanych zgłoszeń"
       },
       "display": null,
       "display_options": null,
@@ -12507,7 +12473,7 @@
       "note": null,
       "conditions": null,
       "required": false,
-      "group": "meta_emails",
+      "group": "meta_submissions",
       "validation": null,
       "validation_message": null,
       "searchable": true
@@ -12676,6 +12642,41 @@
   },
   {
     "collection": "globals",
+    "field": "meta_divider_globals",
+    "type": "alias",
+    "schema": null,
+    "meta": {
+      "collection": "globals",
+      "field": "meta_divider_globals",
+      "special": [
+        "alias",
+        "no-data"
+      ],
+      "interface": "presentation-divider",
+      "options": {
+        "inlineTitle": true,
+        "icon": "link",
+        "title": null,
+        "color": "#A2B5CD"
+      },
+      "display": null,
+      "display_options": null,
+      "readonly": false,
+      "hidden": false,
+      "sort": 15,
+      "width": "full",
+      "translations": null,
+      "note": null,
+      "conditions": null,
+      "required": false,
+      "group": null,
+      "validation": null,
+      "validation_message": null,
+      "searchable": true
+    }
+  },
+  {
+    "collection": "globals",
     "field": "meta_credentials",
     "type": "alias",
     "schema": null,
@@ -12696,7 +12697,7 @@
       "display_options": null,
       "readonly": false,
       "hidden": false,
-      "sort": 19,
+      "sort": 17,
       "width": "full",
       "translations": [
         {
@@ -12704,40 +12705,6 @@
           "translation": "Credentials"
         }
       ],
-      "note": null,
-      "conditions": null,
-      "required": false,
-      "group": null,
-      "validation": null,
-      "validation_message": null,
-      "searchable": true
-    }
-  },
-  {
-    "collection": "globals",
-    "field": "meta_header_globals",
-    "type": "alias",
-    "schema": null,
-    "meta": {
-      "collection": "globals",
-      "field": "meta_header_globals",
-      "special": [
-        "alias",
-        "no-data"
-      ],
-      "interface": "super-header",
-      "options": {
-        "title": "{{title}} • Ustawienia serwisu",
-        "subtitle": "{{url}}",
-        "help": null
-      },
-      "display": null,
-      "display_options": null,
-      "readonly": false,
-      "hidden": false,
-      "sort": 6,
-      "width": "full",
-      "translations": null,
       "note": null,
       "conditions": null,
       "required": false,
@@ -12801,7 +12768,7 @@
       "display_options": null,
       "readonly": false,
       "hidden": false,
-      "sort": 10,
+      "sort": 11,
       "width": "full",
       "translations": null,
       "note": null,
@@ -12815,31 +12782,89 @@
   },
   {
     "collection": "globals",
-    "field": "meta_divider_globals",
+    "field": "meta_header_globals",
     "type": "alias",
     "schema": null,
     "meta": {
       "collection": "globals",
-      "field": "meta_divider_globals",
+      "field": "meta_header_globals",
       "special": [
         "alias",
         "no-data"
       ],
-      "interface": "presentation-divider",
+      "interface": "super-header",
       "options": {
-        "inlineTitle": true,
-        "icon": "link",
-        "title": null,
-        "color": "#A2B5CD"
+        "title": "{{title}} • Ustawienia serwisu",
+        "subtitle": "{{url}}",
+        "help": null
       },
       "display": null,
       "display_options": null,
       "readonly": false,
       "hidden": false,
-      "sort": 17,
+      "sort": 6,
       "width": "full",
       "translations": null,
       "note": null,
+      "conditions": null,
+      "required": false,
+      "group": null,
+      "validation": null,
+      "validation_message": null,
+      "searchable": true
+    }
+  },
+  {
+    "collection": "navigation",
+    "field": "items",
+    "type": "alias",
+    "schema": null,
+    "meta": {
+      "collection": "navigation",
+      "field": "items",
+      "special": [
+        "o2m"
+      ],
+      "interface": "list-o2m",
+      "options": {
+        "enableLink": true,
+        "filter": {
+          "_and": [
+            {
+              "_and": [
+                {
+                  "navigation": {
+                    "_null": true
+                  }
+                },
+                {
+                  "parent": {
+                    "navigation": {
+                      "_null": true
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "template": "{{title}} • {{type}}"
+      },
+      "display": "related-values",
+      "display_options": {
+        "template": "{{title}} • {{type}}"
+      },
+      "readonly": false,
+      "hidden": false,
+      "sort": 10,
+      "width": "full",
+      "translations": [
+        {
+          "language": "pl-PL",
+          "translation": "Elementy"
+        }
+      ],
+      "note": "Links within the menu.",
       "conditions": null,
       "required": false,
       "group": null,
@@ -12963,220 +12988,6 @@
     }
   },
   {
-    "collection": "posts",
-    "field": "meta_tabs",
-    "type": "alias",
-    "schema": null,
-    "meta": {
-      "collection": "posts",
-      "field": "meta_tabs",
-      "special": [
-        "alias",
-        "no-data",
-        "group"
-      ],
-      "interface": "group-tabs",
-      "options": {
-        "fillWidth": true
-      },
-      "display": null,
-      "display_options": null,
-      "readonly": false,
-      "hidden": false,
-      "sort": 7,
-      "width": "full",
-      "translations": [
-        {
-          "language": "en-US",
-          "translation": "Tabs"
-        }
-      ],
-      "note": null,
-      "conditions": null,
-      "required": false,
-      "group": null,
-      "validation": null,
-      "validation_message": null,
-      "searchable": true
-    }
-  },
-  {
-    "collection": "posts",
-    "field": "meta_header_content",
-    "type": "alias",
-    "schema": null,
-    "meta": {
-      "collection": "posts",
-      "field": "meta_header_content",
-      "special": [
-        "alias",
-        "no-data"
-      ],
-      "interface": "super-header",
-      "options": {
-        "title": "Treść",
-        "icon": "text_snippet",
-        "help": "<p><strong>Need inspiration?</strong> Use Flows like AI Ghostwriter to help draft your content.</p>\n<p><em>Note: This uses OpenAI so you'll need to add your API key in the&nbsp;<a href=\"/admin/content/globals\">Globals</a> collection first.</em></p>",
-        "actions": [
-          {
-            "label": "AI Ghostwriter",
-            "icon": "text_increase",
-            "type": "normal",
-            "actionType": "flow",
-            "flow": {
-              "key": "5915dd55-fff8-4d47-b48c-a0e42e5033c1",
-              "collection": "directus_flows"
-            }
-          }
-        ]
-      },
-      "display": null,
-      "display_options": null,
-      "readonly": false,
-      "hidden": false,
-      "sort": 1,
-      "width": "full",
-      "translations": [
-        {
-          "language": "pl-PL",
-          "translation": "Treść"
-        }
-      ],
-      "note": null,
-      "conditions": null,
-      "required": false,
-      "group": "meta_content",
-      "validation": null,
-      "validation_message": null,
-      "searchable": true
-    }
-  },
-  {
-    "collection": "posts",
-    "field": "meta_header_image",
-    "type": "alias",
-    "schema": null,
-    "meta": {
-      "collection": "posts",
-      "field": "meta_header_image",
-      "special": [
-        "alias",
-        "no-data"
-      ],
-      "interface": "super-header",
-      "options": {
-        "title": "Obraz",
-        "icon": "image",
-        "help": "<p><strong>Need inspiration?</strong> Use Flows like AI Image Generator to generate on-brand images for your post using AI.</p>\n<p><em>Note: This uses OpenAI so you'll need to add your API key in the&nbsp;<a href=\"/admin/content/globals\">Globals</a> collection first.</em></p>",
-        "actions": [
-          {
-            "label": "AI Image Generator",
-            "icon": "image",
-            "type": "normal",
-            "actionType": "flow",
-            "flow": {
-              "key": "d4bbac48-a444-49e0-aedb-9af5273b88df",
-              "collection": "directus_flows"
-            }
-          }
-        ]
-      },
-      "display": null,
-      "display_options": null,
-      "readonly": false,
-      "hidden": false,
-      "sort": 8,
-      "width": "full",
-      "translations": [
-        {
-          "language": "pl-PL",
-          "translation": "Obraz"
-        }
-      ],
-      "note": null,
-      "conditions": null,
-      "required": false,
-      "group": "meta_settings",
-      "validation": null,
-      "validation_message": null,
-      "searchable": true
-    }
-  },
-  {
-    "collection": "posts",
-    "field": "meta_content",
-    "type": "alias",
-    "schema": null,
-    "meta": {
-      "collection": "posts",
-      "field": "meta_content",
-      "special": [
-        "alias",
-        "no-data",
-        "group"
-      ],
-      "interface": "group-raw",
-      "options": null,
-      "display": null,
-      "display_options": null,
-      "readonly": false,
-      "hidden": false,
-      "sort": 2,
-      "width": "full",
-      "translations": [
-        {
-          "language": "en-US",
-          "translation": "Content"
-        },
-        {
-          "language": "pl-PL",
-          "translation": "Treść"
-        }
-      ],
-      "note": null,
-      "conditions": null,
-      "required": false,
-      "group": "meta_tabs",
-      "validation": null,
-      "validation_message": null,
-      "searchable": true
-    }
-  },
-  {
-    "collection": "posts",
-    "field": "meta_divider_info",
-    "type": "alias",
-    "schema": null,
-    "meta": {
-      "collection": "posts",
-      "field": "meta_divider_info",
-      "special": [
-        "alias",
-        "no-data"
-      ],
-      "interface": "presentation-divider",
-      "options": {
-        "icon": "calendar_month",
-        "color": "#A2B5CD",
-        "inlineTitle": true
-      },
-      "display": null,
-      "display_options": null,
-      "readonly": false,
-      "hidden": false,
-      "sort": 3,
-      "width": "full",
-      "translations": null,
-      "note": null,
-      "conditions": null,
-      "required": false,
-      "group": "meta_settings",
-      "validation": null,
-      "validation_message": null,
-      "searchable": true
-    }
-  },
-  {
     "collection": "pages",
     "field": "blocks",
     "type": "alias",
@@ -13240,6 +13051,38 @@
       "readonly": false,
       "hidden": false,
       "sort": 4,
+      "width": "full",
+      "translations": null,
+      "note": null,
+      "conditions": null,
+      "required": false,
+      "group": "meta_content",
+      "validation": null,
+      "validation_message": null,
+      "searchable": true
+    }
+  },
+  {
+    "collection": "pages",
+    "field": "meta_notice_pagebuilder",
+    "type": "alias",
+    "schema": null,
+    "meta": {
+      "collection": "pages",
+      "field": "meta_notice_pagebuilder",
+      "special": [
+        "alias",
+        "no-data"
+      ],
+      "interface": "presentation-notice",
+      "options": {
+        "text": "Build dynamic pages quickly using ready-made blocks. <a href=\"https://directus.io/docs/tutorials/getting-started/create-reusable-blocks-with-many-to-any-relationships?ref=simple_cms_notices\" target=\"_blank\">See our documentation to learn more about the Page Builder</a>."
+      },
+      "display": null,
+      "display_options": null,
+      "readonly": false,
+      "hidden": true,
+      "sort": 2,
       "width": "full",
       "translations": null,
       "note": null,
@@ -13325,27 +13168,205 @@
   },
   {
     "collection": "pages",
-    "field": "meta_notice_pagebuilder",
+    "field": "meta_settings",
     "type": "alias",
     "schema": null,
     "meta": {
       "collection": "pages",
-      "field": "meta_notice_pagebuilder",
+      "field": "meta_settings",
       "special": [
         "alias",
-        "no-data"
+        "no-data",
+        "group"
       ],
-      "interface": "presentation-notice",
+      "interface": "group-raw",
+      "options": null,
+      "display": null,
+      "display_options": null,
+      "readonly": false,
+      "hidden": false,
+      "sort": 1,
+      "width": "full",
+      "translations": [
+        {
+          "language": "pl-PL",
+          "translation": "Opcje"
+        }
+      ],
+      "note": null,
+      "conditions": null,
+      "required": false,
+      "group": "meta_tabs",
+      "validation": null,
+      "validation_message": null,
+      "searchable": true
+    }
+  },
+  {
+    "collection": "posts",
+    "field": "meta_tabs",
+    "type": "alias",
+    "schema": null,
+    "meta": {
+      "collection": "posts",
+      "field": "meta_tabs",
+      "special": [
+        "alias",
+        "no-data",
+        "group"
+      ],
+      "interface": "group-tabs",
       "options": {
-        "text": "Build dynamic pages quickly using ready-made blocks. <a href=\"https://directus.io/docs/tutorials/getting-started/create-reusable-blocks-with-many-to-any-relationships?ref=simple_cms_notices\" target=\"_blank\">See our documentation to learn more about the Page Builder</a>."
+        "fillWidth": true
       },
       "display": null,
       "display_options": null,
       "readonly": false,
-      "hidden": true,
-      "sort": 2,
+      "hidden": false,
+      "sort": 7,
+      "width": "full",
+      "translations": [
+        {
+          "language": "en-US",
+          "translation": "Tabs"
+        }
+      ],
+      "note": null,
+      "conditions": null,
+      "required": false,
+      "group": null,
+      "validation": null,
+      "validation_message": null,
+      "searchable": true
+    }
+  },
+  {
+    "collection": "posts",
+    "field": "meta_header_image",
+    "type": "alias",
+    "schema": null,
+    "meta": {
+      "collection": "posts",
+      "field": "meta_header_image",
+      "special": [
+        "alias",
+        "no-data"
+      ],
+      "interface": "super-header",
+      "options": {
+        "title": "Obraz",
+        "icon": "image",
+        "help": "<p><strong>Need inspiration?</strong> Use Flows like AI Image Generator to generate on-brand images for your post using AI.</p>\n<p><em>Note: This uses OpenAI so you'll need to add your API key in the&nbsp;<a href=\"/admin/content/globals\">Globals</a> collection first.</em></p>",
+        "actions": [
+          {
+            "label": "AI Image Generator",
+            "icon": "image",
+            "type": "normal",
+            "actionType": "flow",
+            "flow": {
+              "key": "d4bbac48-a444-49e0-aedb-9af5273b88df",
+              "collection": "directus_flows"
+            }
+          }
+        ]
+      },
+      "display": null,
+      "display_options": null,
+      "readonly": false,
+      "hidden": false,
+      "sort": 8,
+      "width": "full",
+      "translations": [
+        {
+          "language": "pl-PL",
+          "translation": "Obraz"
+        }
+      ],
+      "note": null,
+      "conditions": null,
+      "required": false,
+      "group": "meta_settings",
+      "validation": null,
+      "validation_message": null,
+      "searchable": true
+    }
+  },
+  {
+    "collection": "posts",
+    "field": "meta_divider_info",
+    "type": "alias",
+    "schema": null,
+    "meta": {
+      "collection": "posts",
+      "field": "meta_divider_info",
+      "special": [
+        "alias",
+        "no-data"
+      ],
+      "interface": "presentation-divider",
+      "options": {
+        "icon": "calendar_month",
+        "color": "#A2B5CD",
+        "inlineTitle": true
+      },
+      "display": null,
+      "display_options": null,
+      "readonly": false,
+      "hidden": false,
+      "sort": 3,
       "width": "full",
       "translations": null,
+      "note": null,
+      "conditions": null,
+      "required": false,
+      "group": "meta_settings",
+      "validation": null,
+      "validation_message": null,
+      "searchable": true
+    }
+  },
+  {
+    "collection": "posts",
+    "field": "meta_header_content",
+    "type": "alias",
+    "schema": null,
+    "meta": {
+      "collection": "posts",
+      "field": "meta_header_content",
+      "special": [
+        "alias",
+        "no-data"
+      ],
+      "interface": "super-header",
+      "options": {
+        "title": "Treść",
+        "icon": "text_snippet",
+        "help": "<p><strong>Need inspiration?</strong> Use Flows like AI Ghostwriter to help draft your content.</p>\n<p><em>Note: This uses OpenAI so you'll need to add your API key in the&nbsp;<a href=\"/admin/content/globals\">Globals</a> collection first.</em></p>",
+        "actions": [
+          {
+            "label": "AI Ghostwriter",
+            "icon": "text_increase",
+            "type": "normal",
+            "actionType": "flow",
+            "flow": {
+              "key": "5915dd55-fff8-4d47-b48c-a0e42e5033c1",
+              "collection": "directus_flows"
+            }
+          }
+        ]
+      },
+      "display": null,
+      "display_options": null,
+      "readonly": false,
+      "hidden": false,
+      "sort": 1,
+      "width": "full",
+      "translations": [
+        {
+          "language": "pl-PL",
+          "translation": "Treść"
+        }
+      ],
       "note": null,
       "conditions": null,
       "required": false,
@@ -13356,65 +13377,40 @@
     }
   },
   {
-    "collection": "redirects",
-    "field": "meta_header_redirects",
+    "collection": "posts",
+    "field": "meta_content",
     "type": "alias",
     "schema": null,
     "meta": {
-      "collection": "redirects",
-      "field": "meta_header_redirects",
+      "collection": "posts",
+      "field": "meta_content",
       "special": [
         "alias",
-        "no-data"
+        "no-data",
+        "group"
       ],
-      "interface": "super-header",
-      "options": {
-        "title": "{{url_from}} • {{response_code}}",
-        "subtitle": "Redirecting to: {{url_to}}",
-        "help": "<h2>What Are Redirects?</h2>\n<p>Redirects automatically send visitors from old URLs to new ones when content moves or changes.</p>\n<h2>Setting Up Redirects</h2>\n<ul>\n<li><strong>URL From</strong>: The old path (must be relative, like <code>/old-about-us</code>)</li>\n<li><strong>URL To</strong>: Where visitors should go (can be relative or full URL)</li>\n<li><strong>Response Code</strong>: Choose 301 (permanent) or 302 (temporary)</li>\n</ul>\n<h2>Automatic Redirects</h2>\n<p>When you change a published page's URL, there's a Flow that automatically creates redirects to prevent broken links. You can disable this in the Settings -&gt; Flows.</p>\n<h2>Best Practices</h2>\n<ul>\n<li>Keep URLs descriptive but concise</li>\n<li>Regularly review and clean up old redirects</li>\n<li>Avoid redirect chains</li>\n<li>Test redirects before publishing</li>\n</ul>"
-      },
+      "interface": "group-raw",
+      "options": null,
       "display": null,
       "display_options": null,
       "readonly": false,
       "hidden": false,
-      "sort": 6,
+      "sort": 2,
       "width": "full",
-      "translations": null,
+      "translations": [
+        {
+          "language": "en-US",
+          "translation": "Content"
+        },
+        {
+          "language": "pl-PL",
+          "translation": "Treść"
+        }
+      ],
       "note": null,
       "conditions": null,
       "required": false,
-      "group": null,
-      "validation": null,
-      "validation_message": null,
-      "searchable": true
-    }
-  },
-  {
-    "collection": "directus_users",
-    "field": "posts",
-    "type": "alias",
-    "schema": null,
-    "meta": {
-      "collection": "directus_users",
-      "field": "posts",
-      "special": [
-        "o2m"
-      ],
-      "interface": "list-o2m",
-      "options": {
-        "template": "{{title}}"
-      },
-      "display": "related-values",
-      "display_options": null,
-      "readonly": false,
-      "hidden": false,
-      "sort": 1,
-      "width": "full",
-      "translations": null,
-      "note": "Blog posts this user has authored.",
-      "conditions": null,
-      "required": false,
-      "group": null,
+      "group": "meta_tabs",
       "validation": null,
       "validation_message": null,
       "searchable": true
@@ -13497,6 +13493,71 @@
     }
   },
   {
+    "collection": "redirects",
+    "field": "meta_header_redirects",
+    "type": "alias",
+    "schema": null,
+    "meta": {
+      "collection": "redirects",
+      "field": "meta_header_redirects",
+      "special": [
+        "alias",
+        "no-data"
+      ],
+      "interface": "super-header",
+      "options": {
+        "title": "{{url_from}} • {{response_code}}",
+        "subtitle": "Redirecting to: {{url_to}}",
+        "help": "<h2>What Are Redirects?</h2>\n<p>Redirects automatically send visitors from old URLs to new ones when content moves or changes.</p>\n<h2>Setting Up Redirects</h2>\n<ul>\n<li><strong>URL From</strong>: The old path (must be relative, like <code>/old-about-us</code>)</li>\n<li><strong>URL To</strong>: Where visitors should go (can be relative or full URL)</li>\n<li><strong>Response Code</strong>: Choose 301 (permanent) or 302 (temporary)</li>\n</ul>\n<h2>Automatic Redirects</h2>\n<p>When you change a published page's URL, there's a Flow that automatically creates redirects to prevent broken links. You can disable this in the Settings -&gt; Flows.</p>\n<h2>Best Practices</h2>\n<ul>\n<li>Keep URLs descriptive but concise</li>\n<li>Regularly review and clean up old redirects</li>\n<li>Avoid redirect chains</li>\n<li>Test redirects before publishing</li>\n</ul>"
+      },
+      "display": null,
+      "display_options": null,
+      "readonly": false,
+      "hidden": false,
+      "sort": 6,
+      "width": "full",
+      "translations": null,
+      "note": null,
+      "conditions": null,
+      "required": false,
+      "group": null,
+      "validation": null,
+      "validation_message": null,
+      "searchable": true
+    }
+  },
+  {
+    "collection": "directus_users",
+    "field": "posts",
+    "type": "alias",
+    "schema": null,
+    "meta": {
+      "collection": "directus_users",
+      "field": "posts",
+      "special": [
+        "o2m"
+      ],
+      "interface": "list-o2m",
+      "options": {
+        "template": "{{title}}"
+      },
+      "display": "related-values",
+      "display_options": null,
+      "readonly": false,
+      "hidden": false,
+      "sort": 1,
+      "width": "full",
+      "translations": null,
+      "note": "Blog posts this user has authored.",
+      "conditions": null,
+      "required": false,
+      "group": null,
+      "validation": null,
+      "validation_message": null,
+      "searchable": true
+    }
+  },
+  {
     "collection": "pages",
     "field": "meta_header_pages",
     "type": "alias",
@@ -13563,35 +13624,37 @@
   },
   {
     "collection": "pages",
-    "field": "meta_settings",
+    "field": "meta_tabs",
     "type": "alias",
     "schema": null,
     "meta": {
       "collection": "pages",
-      "field": "meta_settings",
+      "field": "meta_tabs",
       "special": [
         "alias",
         "no-data",
         "group"
       ],
-      "interface": "group-raw",
-      "options": null,
+      "interface": "group-tabs",
+      "options": {
+        "fillWidth": true
+      },
       "display": null,
       "display_options": null,
       "readonly": false,
       "hidden": false,
-      "sort": 1,
+      "sort": 8,
       "width": "full",
       "translations": [
         {
-          "language": "pl-PL",
-          "translation": "Opcje"
+          "language": "en-US",
+          "translation": "Tabs"
         }
       ],
       "note": null,
       "conditions": null,
       "required": false,
-      "group": "meta_tabs",
+      "group": null,
       "validation": null,
       "validation_message": null,
       "searchable": true

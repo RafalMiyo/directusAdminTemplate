@@ -7,11 +7,11 @@
     "post": null,
     "label": "Skontaktuj się",
     "variant": "default",
-    "button_group": null,
+    "button_group": "ed85cfb5-cf34-4979-9036-f2433ae5511f",
     "url": null,
     "date_created": "2025-05-07T01:25:11.102Z",
-    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
-    "date_updated": "2026-05-29T18:16:24.883Z",
+    "user_created": null,
+    "date_updated": "2026-05-30T16:53:56.089Z",
     "user_updated": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2"
   },
   {
@@ -22,11 +22,11 @@
     "post": null,
     "label": "O nas",
     "variant": "default",
-    "button_group": null,
+    "button_group": "f4c3d5c6-7a9a-400e-9de1-8e60a87d5127",
     "url": null,
     "date_created": "2025-05-07T01:25:11.102Z",
-    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
-    "date_updated": "2026-05-29T18:16:47.694Z",
+    "user_created": null,
+    "date_updated": "2026-06-01T16:39:38.664Z",
     "user_updated": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2"
   }
 ]

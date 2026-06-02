@@ -4,9 +4,9 @@
     "id": "1134799b-3fd1-47ea-963f-13d8ac1b9e3a",
     "tagline": "About Us",
     "date_created": "2025-05-07T01:22:45.368Z",
-    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
-    "date_updated": "2026-05-28T21:44:33.054Z",
-    "user_updated": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
+    "user_created": null,
+    "date_updated": "2026-05-29T19:56:18.582Z",
+    "user_updated": null,
     "content": null
   },
   {
@@ -14,19 +14,62 @@
     "id": "129625db-433f-4104-9922-3b803ba4599d",
     "tagline": "Why Us?",
     "date_created": "2025-05-07T01:22:45.368Z",
-    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
-    "date_updated": "2026-05-28T21:44:33.060Z",
+    "user_created": null,
+    "date_updated": "2026-06-01T17:27:43.367Z",
     "user_updated": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
-    "content": null
+    "content": {
+      "time": 1780334861109,
+      "blocks": [
+        {
+          "id": "F366FXEcp-",
+          "type": "nestedlist",
+          "data": {
+            "style": "unordered",
+            "items": [
+              {
+                "content": "lista",
+                "items": []
+              },
+              {
+                "content": "lista",
+                "items": []
+              }
+            ]
+          }
+        },
+        {
+          "id": "iO95Yer5wQ",
+          "type": "image",
+          "data": {
+            "caption": "",
+            "withBorder": false,
+            "withBackground": false,
+            "stretched": false,
+            "file": {
+              "width": null,
+              "height": null,
+              "size": "6975",
+              "name": "MiyoStudio.svg",
+              "title": "Miyo Studio",
+              "extension": "svg",
+              "fileId": "6513325e-cecc-4a5b-86de-696c036c357a",
+              "fileURL": "/files/6513325e-cecc-4a5b-86de-696c036c357a",
+              "url": "/assets/6513325e-cecc-4a5b-86de-696c036c357a"
+            }
+          }
+        }
+      ],
+      "version": "2.31.2"
+    }
   },
   {
     "headline": "We're different than all the rest.",
     "id": "1619b2fe-ce09-4a78-8c47-1428995c7c1c",
     "tagline": null,
     "date_created": "2025-05-07T01:22:45.368Z",
-    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
-    "date_updated": "2026-05-28T21:44:33.066Z",
-    "user_updated": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
+    "user_created": null,
+    "date_updated": "2026-05-29T19:56:18.590Z",
+    "user_updated": null,
     "content": null
   },
   {
@@ -34,9 +77,9 @@
     "id": "a6275645-16b7-4994-8100-8c43ca07ab06",
     "tagline": null,
     "date_created": "2025-05-07T01:22:45.368Z",
-    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
-    "date_updated": "2026-05-28T21:44:33.072Z",
-    "user_updated": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
+    "user_created": null,
+    "date_updated": "2026-05-29T19:56:18.595Z",
+    "user_updated": null,
     "content": null
   }
 ]

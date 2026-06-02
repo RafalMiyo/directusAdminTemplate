@@ -3,23 +3,44 @@
     "id": "36493b64-2bad-4c58-9d70-785ccb12ee26",
     "on_success": "message",
     "sort": null,
-    "submit_label": "Get Started",
-    "success_message": null,
+    "submit_label": "Wyślij",
+    "success_message": "Dziękujemy za wiadomość!",
     "title": "Kontakt",
-    "success_redirect_url": null,
+    "success_redirect_url": "/thanks",
     "is_active": true,
-    "emails": null,
+    "emails": [
+      {
+        "email": [
+          "kontakt@miyostudio.pl"
+        ],
+        "temat": "Wiadomość z formularza kontaktowego",
+        "wiadomosc": "<p>od: {name} {# last-name #}</p>"
+      }
+    ],
     "date_created": "2025-05-07T01:00:24.531Z",
-    "user_created": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
-    "date_updated": "2026-05-29T18:47:27.342Z",
+    "user_created": null,
+    "date_updated": "2026-06-02T16:30:10.299Z",
     "user_updated": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2",
+    "submissions": [
+      "02c9492b-81e2-462b-b657-ca636b064837",
+      "24eaf4b9-0ce3-4eb3-8965-af02a4bde97a",
+      "52d8a47e-dd06-4ee0-bfe9-9335475e253a",
+      "5475c11d-f1ef-4048-b37f-78daa47c3c15",
+      "58ed25cb-c4aa-414a-b060-427811df73db",
+      "697692d5-a3b7-43c0-acfe-201b9c05d69a",
+      "9c230be1-9416-41d7-b989-0a4d74862149",
+      "a0aa9560-40dd-4bf0-a05b-bce5ca79adcf",
+      "cbfc5450-2a3b-45ff-bb32-588847ddd869",
+      "cf4888d6-ec67-4c85-90a4-a26eac662469",
+      "d2de6569-f02f-4e48-8a16-0ebe02c9fdbb",
+      "f06584a0-71b5-46fd-b43b-260d8000940a"
+    ],
     "fields": [
       "eef0eb77-ecab-4fba-9903-c46d6ad6d85b",
       "bbc7b1c6-304e-4ee1-9afa-c5cffda6af27",
       "a3d87bc0-f143-44ca-bea0-9eaf56b67783",
       "a5222af8-f9a2-4d1a-9713-7ce0e2d5edc5",
       "56c64efd-520f-4578-acca-e0565e247681"
-    ],
-    "submissions": []
+    ]
   }
 ]

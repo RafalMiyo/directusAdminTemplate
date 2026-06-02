@@ -1,5 +1,16 @@
 {
-  "id": null,
+  "description": "Opis strony główny",
+  "id": "29b2894d-974f-4294-afc8-df559af52caa",
   "social_links": [],
-  "date_created": "CURRENT_TIMESTAMP"
+  "title": "MiyoStudio",
+  "url": "http://localhost:4321",
+  "favicon": "6513325e-cecc-4a5b-86de-696c036c357a",
+  "logo": "fe18b2b2-f0ee-4adb-a7e0-a7f98997964b",
+  "openai_api_key": null,
+  "directus_url": null,
+  "logo_dark_mode": null,
+  "date_created": "2026-05-29T19:57:11.571Z",
+  "user_created": null,
+  "date_updated": "2026-05-30T16:11:53.830Z",
+  "user_updated": "c84e2ddc-19a9-4bf4-bec1-7e588b4b54e2"
 }

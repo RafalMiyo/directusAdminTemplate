@@ -20,20 +20,20 @@
     "users": null
   },
   {
-    "id": "910e8979-4d28-410c-809b-700ccc03e477",
-    "name": "Administrator",
-    "icon": "verified",
-    "description": "$t:admin_description",
+    "id": "d70780bd-f3ed-418b-98c2-f5354fd3fa68",
+    "name": "Content Admin",
+    "icon": "admin_panel_settings",
+    "description": "Role with full rights to edit all content. Useful for simple sites or those without publishing approval workflows.",
     "parent": null,
     "children": null,
     "policies": null,
     "users": null
   },
   {
-    "id": "d70780bd-f3ed-418b-98c2-f5354fd3fa68",
-    "name": "Content Admin",
-    "icon": "admin_panel_settings",
-    "description": "Role with full rights to edit all content. Useful for simple sites or those without publishing approval workflows.",
+    "id": "fb34db3d-0996-4458-bfc1-4116c6cfef80",
+    "name": "Administrator",
+    "icon": "verified",
+    "description": "$t:admin_description",
     "parent": null,
     "children": null,
     "policies": null,

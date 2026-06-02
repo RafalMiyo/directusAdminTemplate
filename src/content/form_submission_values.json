@@ -1,20 +1,524 @@
 [
   {
-    "id": "28f8820f-def4-4b3b-b35d-b79fc7f731a1",
-    "form_submission": "3805e2c0-ebba-4070-a1b3-b39ba1b4932b",
-    "field": null,
-    "value": "Steve",
-    "sort": 1,
+    "id": "005bf012-dbb2-4c18-9dc0-da77addeeaae",
+    "form_submission": "58ed25cb-c4aa-414a-b060-427811df73db",
+    "field": "56c64efd-520f-4578-acca-e0565e247681",
+    "value": "",
+    "sort": null,
     "file": null,
-    "timestamp": null
+    "timestamp": "2026-06-02T14:05:41.021Z"
   },
   {
-    "id": "54e554ef-82e7-463e-8542-624352cdb5ca",
-    "form_submission": "3805e2c0-ebba-4070-a1b3-b39ba1b4932b",
-    "field": "a3d87bc0-f143-44ca-bea0-9eaf56b67783",
-    "value": "steve@example.com",
-    "sort": 2,
+    "id": "05eeeb51-3eef-4170-82a5-93e076f24d34",
+    "form_submission": "52d8a47e-dd06-4ee0-bfe9-9335475e253a",
+    "field": "56c64efd-520f-4578-acca-e0565e247681",
+    "value": "sdfdsf",
+    "sort": null,
     "file": null,
-    "timestamp": null
+    "timestamp": "2026-06-02T16:30:02.022Z"
+  },
+  {
+    "id": "099df36f-cd0d-4c42-ab8f-e9b3e317274e",
+    "form_submission": "f06584a0-71b5-46fd-b43b-260d8000940a",
+    "field": "a5222af8-f9a2-4d1a-9713-7ce0e2d5edc5",
+    "value": "",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:27:35.769Z"
+  },
+  {
+    "id": "121bf61b-6ef9-4990-b7d9-36f13d00a3c5",
+    "form_submission": "d2de6569-f02f-4e48-8a16-0ebe02c9fdbb",
+    "field": "56c64efd-520f-4578-acca-e0565e247681",
+    "value": "",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:22:47.144Z"
+  },
+  {
+    "id": "130d5fdc-58ef-4590-a6ee-31a311570252",
+    "form_submission": "9c230be1-9416-41d7-b989-0a4d74862149",
+    "field": "eef0eb77-ecab-4fba-9903-c46d6ad6d85b",
+    "value": "Jan",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:06:41.688Z"
+  },
+  {
+    "id": "19979b6a-c8df-4430-92ba-49a855178d65",
+    "form_submission": "cf4888d6-ec67-4c85-90a4-a26eac662469",
+    "field": "a5222af8-f9a2-4d1a-9713-7ce0e2d5edc5",
+    "value": "",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:11:25.302Z"
+  },
+  {
+    "id": "1a98a890-8839-43c9-bb4b-19165eb7e64d",
+    "form_submission": "a0aa9560-40dd-4bf0-a05b-bce5ca79adcf",
+    "field": "eef0eb77-ecab-4fba-9903-c46d6ad6d85b",
+    "value": "test",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:06:11.202Z"
+  },
+  {
+    "id": "210f72a8-614f-4781-b7e3-8023663c36f1",
+    "form_submission": "52d8a47e-dd06-4ee0-bfe9-9335475e253a",
+    "field": "eef0eb77-ecab-4fba-9903-c46d6ad6d85b",
+    "value": "Rafał",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:30:01.998Z"
+  },
+  {
+    "id": "22cce930-49da-4095-8799-5a1fc0937e06",
+    "form_submission": "697692d5-a3b7-43c0-acfe-201b9c05d69a",
+    "field": "a5222af8-f9a2-4d1a-9713-7ce0e2d5edc5",
+    "value": "",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:12:51.721Z"
+  },
+  {
+    "id": "244685c2-5750-4b06-9c6b-9a40ba8a2a09",
+    "form_submission": "d2de6569-f02f-4e48-8a16-0ebe02c9fdbb",
+    "field": "eef0eb77-ecab-4fba-9903-c46d6ad6d85b",
+    "value": "Rafał",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:22:47.131Z"
+  },
+  {
+    "id": "273c9926-e270-4ba4-89a7-fc5e5f65b0d6",
+    "form_submission": "58ed25cb-c4aa-414a-b060-427811df73db",
+    "field": "a3d87bc0-f143-44ca-bea0-9eaf56b67783",
+    "value": "erafal8@gmail.com",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:05:41.013Z"
+  },
+  {
+    "id": "2a3f930a-713c-45aa-8574-02d88a6e6fce",
+    "form_submission": "24eaf4b9-0ce3-4eb3-8965-af02a4bde97a",
+    "field": "a3d87bc0-f143-44ca-bea0-9eaf56b67783",
+    "value": "erafal8@gmail.com",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:13:19.685Z"
+  },
+  {
+    "id": "2e5547d8-5c4c-4f91-8cc4-7012f907fcea",
+    "form_submission": "58ed25cb-c4aa-414a-b060-427811df73db",
+    "field": "a5222af8-f9a2-4d1a-9713-7ce0e2d5edc5",
+    "value": "sales",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:05:41.017Z"
+  },
+  {
+    "id": "335f8de0-45d5-4099-a6da-a34bd75f3260",
+    "form_submission": "cbfc5450-2a3b-45ff-bb32-588847ddd869",
+    "field": "56c64efd-520f-4578-acca-e0565e247681",
+    "value": "test",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:08:46.131Z"
+  },
+  {
+    "id": "42db9afb-bc7b-40f9-aafd-3c4fede90d23",
+    "form_submission": "5475c11d-f1ef-4048-b37f-78daa47c3c15",
+    "field": "a5222af8-f9a2-4d1a-9713-7ce0e2d5edc5",
+    "value": "",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:22:53.181Z"
+  },
+  {
+    "id": "447c35a8-8c2b-4e7c-94cc-67986be8d3ad",
+    "form_submission": "02c9492b-81e2-462b-b657-ca636b064837",
+    "field": "a3d87bc0-f143-44ca-bea0-9eaf56b67783",
+    "value": "erafal8@gmail.com",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:26:45.967Z"
+  },
+  {
+    "id": "4c1502d9-1aa4-41c6-8d7c-5e09a7a582f8",
+    "form_submission": "a0aa9560-40dd-4bf0-a05b-bce5ca79adcf",
+    "field": "a3d87bc0-f143-44ca-bea0-9eaf56b67783",
+    "value": "erafal8@gmail.com",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:06:11.210Z"
+  },
+  {
+    "id": "4cf196a0-0105-461d-875f-b1c9ef03a3bb",
+    "form_submission": "02c9492b-81e2-462b-b657-ca636b064837",
+    "field": "56c64efd-520f-4578-acca-e0565e247681",
+    "value": "test",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:26:45.975Z"
+  },
+  {
+    "id": "4e1b7c45-63a8-4f74-add0-414967b6bda0",
+    "form_submission": "cf4888d6-ec67-4c85-90a4-a26eac662469",
+    "field": "56c64efd-520f-4578-acca-e0565e247681",
+    "value": "tefds",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:11:25.305Z"
+  },
+  {
+    "id": "533b341f-7a0b-4a21-9323-fb7e7c867ca4",
+    "form_submission": "cf4888d6-ec67-4c85-90a4-a26eac662469",
+    "field": "a3d87bc0-f143-44ca-bea0-9eaf56b67783",
+    "value": "erafal8@gmail.com",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:11:25.299Z"
+  },
+  {
+    "id": "590c9ff4-5188-4fb8-a0ee-47b286e8648e",
+    "form_submission": "d2de6569-f02f-4e48-8a16-0ebe02c9fdbb",
+    "field": "bbc7b1c6-304e-4ee1-9afa-c5cffda6af27",
+    "value": "Jasiński",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:22:47.134Z"
+  },
+  {
+    "id": "59bffc8d-c821-410d-a4f0-7fb96205b7fc",
+    "form_submission": "a0aa9560-40dd-4bf0-a05b-bce5ca79adcf",
+    "field": "a5222af8-f9a2-4d1a-9713-7ce0e2d5edc5",
+    "value": "",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:06:11.213Z"
+  },
+  {
+    "id": "5c4dca4c-5255-40ba-a4ef-56f2022e117e",
+    "form_submission": "58ed25cb-c4aa-414a-b060-427811df73db",
+    "field": "eef0eb77-ecab-4fba-9903-c46d6ad6d85b",
+    "value": "Rafał",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:05:41.001Z"
+  },
+  {
+    "id": "5d73968a-bbbd-4248-b85f-a0d7803d28e1",
+    "form_submission": "697692d5-a3b7-43c0-acfe-201b9c05d69a",
+    "field": "56c64efd-520f-4578-acca-e0565e247681",
+    "value": "",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:12:51.726Z"
+  },
+  {
+    "id": "6aadd481-af77-46e8-86f8-23e8006da115",
+    "form_submission": "f06584a0-71b5-46fd-b43b-260d8000940a",
+    "field": "eef0eb77-ecab-4fba-9903-c46d6ad6d85b",
+    "value": "Rafał",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:27:35.749Z"
+  },
+  {
+    "id": "7252001d-bc36-494e-bb0e-ef24438f8b77",
+    "form_submission": "a0aa9560-40dd-4bf0-a05b-bce5ca79adcf",
+    "field": "bbc7b1c6-304e-4ee1-9afa-c5cffda6af27",
+    "value": "test",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:06:11.206Z"
+  },
+  {
+    "id": "76588476-f734-4c8a-b22b-2cfe9c284d19",
+    "form_submission": "24eaf4b9-0ce3-4eb3-8965-af02a4bde97a",
+    "field": "eef0eb77-ecab-4fba-9903-c46d6ad6d85b",
+    "value": "Rafał",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:13:19.680Z"
+  },
+  {
+    "id": "79a238d0-f9f4-453e-8c71-70fd75061651",
+    "form_submission": "9c230be1-9416-41d7-b989-0a4d74862149",
+    "field": "bbc7b1c6-304e-4ee1-9afa-c5cffda6af27",
+    "value": "Kowalski",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:06:41.693Z"
+  },
+  {
+    "id": "811a3498-d803-4bf8-916b-470f45e52cab",
+    "form_submission": "cbfc5450-2a3b-45ff-bb32-588847ddd869",
+    "field": "bbc7b1c6-304e-4ee1-9afa-c5cffda6af27",
+    "value": "Jasiński",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:08:46.124Z"
+  },
+  {
+    "id": "8aa96dec-e06d-4214-a389-8ce6b655dcaf",
+    "form_submission": "24eaf4b9-0ce3-4eb3-8965-af02a4bde97a",
+    "field": "a5222af8-f9a2-4d1a-9713-7ce0e2d5edc5",
+    "value": "",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:13:19.688Z"
+  },
+  {
+    "id": "8db4c764-54f6-4958-aac3-311e942cdccf",
+    "form_submission": "d2de6569-f02f-4e48-8a16-0ebe02c9fdbb",
+    "field": "a3d87bc0-f143-44ca-bea0-9eaf56b67783",
+    "value": "erafal8@gmail.com",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:22:47.137Z"
+  },
+  {
+    "id": "970ef1c7-7c43-45c4-b8fe-b551188883ab",
+    "form_submission": "5475c11d-f1ef-4048-b37f-78daa47c3c15",
+    "field": "56c64efd-520f-4578-acca-e0565e247681",
+    "value": "",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:22:53.185Z"
+  },
+  {
+    "id": "a4f34193-5e59-46ae-a59e-a9fe6e2f20e1",
+    "form_submission": "cbfc5450-2a3b-45ff-bb32-588847ddd869",
+    "field": "a5222af8-f9a2-4d1a-9713-7ce0e2d5edc5",
+    "value": "sales",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:08:46.129Z"
+  },
+  {
+    "id": "ab3b64cd-4695-4311-9311-e4885ab19771",
+    "form_submission": "f06584a0-71b5-46fd-b43b-260d8000940a",
+    "field": "bbc7b1c6-304e-4ee1-9afa-c5cffda6af27",
+    "value": "Jasiński",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:27:35.754Z"
+  },
+  {
+    "id": "ac4cea52-1353-4cb9-b1e0-77fa5a28e5d3",
+    "form_submission": "24eaf4b9-0ce3-4eb3-8965-af02a4bde97a",
+    "field": "56c64efd-520f-4578-acca-e0565e247681",
+    "value": "",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:13:19.690Z"
+  },
+  {
+    "id": "ad8f689f-105d-4f4b-aaa4-f931c85fb1b1",
+    "form_submission": "697692d5-a3b7-43c0-acfe-201b9c05d69a",
+    "field": "bbc7b1c6-304e-4ee1-9afa-c5cffda6af27",
+    "value": "Jasiński",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:12:51.712Z"
+  },
+  {
+    "id": "af0d8fa0-1146-4adc-b53d-c8143ec73a89",
+    "form_submission": "02c9492b-81e2-462b-b657-ca636b064837",
+    "field": "a5222af8-f9a2-4d1a-9713-7ce0e2d5edc5",
+    "value": "",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:26:45.972Z"
+  },
+  {
+    "id": "b07deb86-6ccf-44c1-8d3f-e27b019703d9",
+    "form_submission": "9c230be1-9416-41d7-b989-0a4d74862149",
+    "field": "a3d87bc0-f143-44ca-bea0-9eaf56b67783",
+    "value": "jan@example.com",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:06:41.696Z"
+  },
+  {
+    "id": "b37ff4aa-7895-4cb1-be4e-4545bf713091",
+    "form_submission": "02c9492b-81e2-462b-b657-ca636b064837",
+    "field": "eef0eb77-ecab-4fba-9903-c46d6ad6d85b",
+    "value": "Rafał",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:26:45.956Z"
+  },
+  {
+    "id": "b400c5bb-0cca-49a6-b035-7db4e157ff85",
+    "form_submission": "5475c11d-f1ef-4048-b37f-78daa47c3c15",
+    "field": "a3d87bc0-f143-44ca-bea0-9eaf56b67783",
+    "value": "erafal8@gmail.com",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:22:53.178Z"
+  },
+  {
+    "id": "b81d6b4e-7e27-48a8-ba5b-6f3b59d7e7c1",
+    "form_submission": "02c9492b-81e2-462b-b657-ca636b064837",
+    "field": "bbc7b1c6-304e-4ee1-9afa-c5cffda6af27",
+    "value": "Jasiński",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:26:45.964Z"
+  },
+  {
+    "id": "c4bd0681-5130-4e6c-9535-e9d6a575f6cf",
+    "form_submission": "cbfc5450-2a3b-45ff-bb32-588847ddd869",
+    "field": "eef0eb77-ecab-4fba-9903-c46d6ad6d85b",
+    "value": "Rafał",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:08:46.119Z"
+  },
+  {
+    "id": "ca1c577a-40f5-425d-af75-a48255691eb6",
+    "form_submission": "52d8a47e-dd06-4ee0-bfe9-9335475e253a",
+    "field": "bbc7b1c6-304e-4ee1-9afa-c5cffda6af27",
+    "value": "Jasiński",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:30:02.004Z"
+  },
+  {
+    "id": "cad388e4-2edd-4bea-822e-a6a0f8748ad1",
+    "form_submission": "697692d5-a3b7-43c0-acfe-201b9c05d69a",
+    "field": "eef0eb77-ecab-4fba-9903-c46d6ad6d85b",
+    "value": "Rafał",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:12:51.708Z"
+  },
+  {
+    "id": "cc5e9029-0bca-4861-81cf-b6e480209a4f",
+    "form_submission": "52d8a47e-dd06-4ee0-bfe9-9335475e253a",
+    "field": "a5222af8-f9a2-4d1a-9713-7ce0e2d5edc5",
+    "value": "",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:30:02.015Z"
+  },
+  {
+    "id": "db43a832-6fd6-416c-8df9-c034bb7b4797",
+    "form_submission": "5475c11d-f1ef-4048-b37f-78daa47c3c15",
+    "field": "bbc7b1c6-304e-4ee1-9afa-c5cffda6af27",
+    "value": "Jasiński",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:22:53.175Z"
+  },
+  {
+    "id": "deed4477-1ec6-4cc1-b2eb-3f6449b0411a",
+    "form_submission": "5475c11d-f1ef-4048-b37f-78daa47c3c15",
+    "field": "eef0eb77-ecab-4fba-9903-c46d6ad6d85b",
+    "value": "Rafał",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:22:53.171Z"
+  },
+  {
+    "id": "e1d378c7-4a31-41ab-aecf-4715fca00061",
+    "form_submission": "d2de6569-f02f-4e48-8a16-0ebe02c9fdbb",
+    "field": "a5222af8-f9a2-4d1a-9713-7ce0e2d5edc5",
+    "value": "",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:22:47.140Z"
+  },
+  {
+    "id": "e977317b-9e08-4d71-997d-a21ab15eb6e2",
+    "form_submission": "cbfc5450-2a3b-45ff-bb32-588847ddd869",
+    "field": "a3d87bc0-f143-44ca-bea0-9eaf56b67783",
+    "value": "erafal8@gmail.com",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:08:46.126Z"
+  },
+  {
+    "id": "eb98c230-7328-4a0a-87ef-ecea40788713",
+    "form_submission": "a0aa9560-40dd-4bf0-a05b-bce5ca79adcf",
+    "field": "56c64efd-520f-4578-acca-e0565e247681",
+    "value": "",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:06:11.216Z"
+  },
+  {
+    "id": "ecf88293-a5b6-4a1a-a669-da97e2a64cdc",
+    "form_submission": "cf4888d6-ec67-4c85-90a4-a26eac662469",
+    "field": "bbc7b1c6-304e-4ee1-9afa-c5cffda6af27",
+    "value": "Jasiński",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:11:25.294Z"
+  },
+  {
+    "id": "efcc46ec-a5a7-48e5-955e-69cd199f081c",
+    "form_submission": "58ed25cb-c4aa-414a-b060-427811df73db",
+    "field": "bbc7b1c6-304e-4ee1-9afa-c5cffda6af27",
+    "value": "Rafał",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:05:41.006Z"
+  },
+  {
+    "id": "f0779758-c74c-4a5f-bcbc-13ed0f2a78cb",
+    "form_submission": "cf4888d6-ec67-4c85-90a4-a26eac662469",
+    "field": "eef0eb77-ecab-4fba-9903-c46d6ad6d85b",
+    "value": "Rafał",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:11:25.289Z"
+  },
+  {
+    "id": "f1048cdc-2fcd-4fc4-90ea-d17b894c43a9",
+    "form_submission": "697692d5-a3b7-43c0-acfe-201b9c05d69a",
+    "field": "a3d87bc0-f143-44ca-bea0-9eaf56b67783",
+    "value": "erafal8@gmail.com",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:12:51.718Z"
+  },
+  {
+    "id": "f1ab6af2-d25f-4712-a49c-b30df6cc0c6a",
+    "form_submission": "f06584a0-71b5-46fd-b43b-260d8000940a",
+    "field": "a3d87bc0-f143-44ca-bea0-9eaf56b67783",
+    "value": "erafal8@gmail.com",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:27:35.758Z"
+  },
+  {
+    "id": "f7002c4e-f869-4f58-a6dc-7312709839df",
+    "form_submission": "f06584a0-71b5-46fd-b43b-260d8000940a",
+    "field": "56c64efd-520f-4578-acca-e0565e247681",
+    "value": "dasd",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:27:35.773Z"
+  },
+  {
+    "id": "fcbfe4ae-f718-4423-9b47-2b9dfc02d870",
+    "form_submission": "52d8a47e-dd06-4ee0-bfe9-9335475e253a",
+    "field": "a3d87bc0-f143-44ca-bea0-9eaf56b67783",
+    "value": "erafal8@gmail.com",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T16:30:02.010Z"
+  },
+  {
+    "id": "ff210318-1faf-4655-a0f3-a395cf4b0606",
+    "form_submission": "24eaf4b9-0ce3-4eb3-8965-af02a4bde97a",
+    "field": "bbc7b1c6-304e-4ee1-9afa-c5cffda6af27",
+    "value": "Jasiński",
+    "sort": null,
+    "file": null,
+    "timestamp": "2026-06-02T14:13:19.683Z"
   }
 ]

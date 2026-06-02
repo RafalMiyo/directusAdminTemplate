@@ -1,13 +1,13 @@
 {
   "id": 1,
-  "project_name": "Directus",
-  "project_url": "https://directus.io/",
+  "project_name": "Directuss",
+  "project_url": "http://localhost:4321",
   "project_color": "#6644FF",
   "project_logo": null,
   "public_foreground": null,
   "public_background": null,
   "public_note": null,
-  "auth_login_attempts": 10,
+  "auth_login_attempts": 25,
   "auth_password_policy": "/^.{8,}$/",
   "storage_asset_transform": "all",
   "storage_asset_presets": [
@@ -31,6 +31,7 @@
       "transforms": []
     }
   ],
+  "custom_css": null,
   "storage_default_folder": "ece7bab9-5433-4a63-b9f7-bde8b517d6d9",
   "basemaps": null,
   "mapbox_key": null,
@@ -77,13 +78,15 @@
       "enabled": false
     }
   ],
-  "project_descriptor": null,
+  "project_descriptor": " ",
   "default_language": "pl-PL",
   "custom_aspect_ratios": null,
   "public_favicon": null,
   "default_appearance": "auto",
   "default_theme_light": "Directus Default",
+  "theme_light_overrides": null,
   "default_theme_dark": "Directus Default",
+  "theme_dark_overrides": null,
   "report_error_url": null,
   "report_bug_url": null,
   "report_feature_url": null,
@@ -93,7 +96,7 @@
   "public_registration_email_filter": null,
   "visual_editor_urls": [
     {
-      "url": "http://localhost:3000?visual-editing=true"
+      "url": "http://localhost:4321/?visual-editing=true"
     },
     {
       "url": "http://localhost:3000/blog?visual-editing=true"
@@ -102,13 +105,13 @@
       "url": "https://directus.io/{{$version}}"
     }
   ],
-  "project_id": "019e6ff9-c0db-74ee-a668-e251aebb1b46",
+  "project_id": "019e73f6-52d0-734c-82b5-22c7a5ff63b9",
   "mcp_enabled": false,
   "mcp_allow_deletes": false,
   "mcp_prompts_collection": null,
   "mcp_system_prompt_enabled": true,
   "mcp_system_prompt": null,
-  "project_owner": "postmaster@miyostudio.pl",
+  "project_owner": "kontakt@miyostudio.pl",
   "project_usage": "commercial",
   "org_name": "miyo",
   "product_updates": false,

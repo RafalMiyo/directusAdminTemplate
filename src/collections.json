@@ -266,7 +266,7 @@
       "collection": "block_hero",
       "icon": "aspect_ratio",
       "note": null,
-      "display_template": "{{headline}}",
+      "display_template": "{{content}}",
       "hidden": true,
       "singleton": false,
       "translations": [
@@ -403,7 +403,7 @@
       "collection": "block_richtext",
       "icon": "format_color_text",
       "note": null,
-      "display_template": "{{headline}}",
+      "display_template": "{{content}}",
       "hidden": true,
       "singleton": false,
       "translations": [
@@ -721,7 +721,7 @@
       "archive_app_filter": true,
       "archive_value": null,
       "unarchive_value": null,
-      "sort_field": null,
+      "sort_field": "sort",
       "accountability": "all",
       "color": null,
       "item_duplication_fields": [
